@@ -1,0 +1,106 @@
+<style>
+  .theme-set{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+  .theme-card{overflow:hidden;border:1px solid #d1d7df;border-radius:12px;background:white}
+  .theme-visual{height:235px;padding:14px;display:flex;flex-direction:column;gap:12px}
+  .theme-nav{display:flex;justify-content:space-between;font-size:10px;font-weight:700}
+  .theme-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:10px;align-items:center;flex:1}
+  .theme-title{font-size:25px;line-height:.96;font-weight:800;letter-spacing:-1.4px}
+  .theme-copy{font-size:9px;line-height:1.4;margin-top:7px}
+  .theme-art{height:100px;display:grid;place-items:center;overflow:hidden}
+  .theme-art svg{width:100%;height:100%}
+  .theme-links{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+  .theme-links span{height:30px;padding:5px;font-size:8px;font-weight:700}
+  .theme-info{padding:12px 15px 15px}
+  .theme-info h3{margin:0 0 5px;font-size:17px}
+  .theme-info p{margin:0;font-size:12px;line-height:1.45}
+  .theme-info small{display:block;margin-top:8px;font-size:10px;font-weight:700}
+  .theme-wave{stroke-dasharray:400;stroke-dashoffset:400;animation:trace 2.6s ease-in-out infinite alternate}
+  @keyframes trace{to{stroke-dashoffset:0}}
+  @media(prefers-reduced-motion:reduce){.theme-wave{animation:none}}
+  @media(max-width:1050px){.theme-set{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:650px){.theme-set{grid-template-columns:1fr}.theme-visual{height:210px}}
+</style>
+<h2>Sample themes</h2>
+<p class="subtitle">Research discovery stays first. Compare the visual language, graphics and motion—then tell me which feels closest.</p>
+<div class="theme-set">
+  <article class="theme-card">
+    <div class="theme-visual" style="background:#f2f5f2;color:#142723">
+      <div class="theme-nav"><span>HUMACH / RESEARCH</span><span>AREAS　PROJECTS　PEOPLE</span></div>
+      <div class="theme-hero"><div><b style="font-size:9px;color:#087b70">HUMAN-CENTERED COMPUTING</b><div class="theme-title">Research for living systems.</div><div class="theme-copy">AI, health and computing—connected to the people they serve.</div></div>
+        <div class="theme-art" style="background:#dce9df;border-radius:48% 52% 42% 58%"><svg viewBox="0 0 180 100" aria-hidden="true"><path class="theme-wave" d="M0 54 C25 8 42 96 68 49 S106 8 123 53 S151 90 180 34" fill="none" stroke="#087b70" stroke-width="3"/><path d="M0 70 C25 23 42 100 68 64 S106 21 123 70 S151 98 180 52" fill="none" stroke="#de775b" stroke-width="1.5"/></svg></div>
+      </div><div class="theme-links"><span style="background:#087b70;color:white">RESEARCH</span><span style="background:#e1e9e2">PROJECTS</span><span style="background:#e1e9e2">OUTPUTS</span></div>
+    </div><div class="theme-info"><h3>Open Lab</h3><p>Human and health-led. Light surfaces, deep teal, warm coral, and organic signal drawings.</p><small>Motion: signal trace draws in; still under reduced motion.</small></div>
+  </article>
+  <article class="theme-card">
+    <div class="theme-visual" style="background:#111b27;color:#f3f5f8">
+      <div class="theme-nav"><span>HUMACH / SYSTEMS</span><span>RESEARCH　DATA　TEAM</span></div>
+      <div class="theme-hero"><div><b style="font-size:9px;color:#8bd6d0">SIGNAL → INSIGHT</b><div class="theme-title">See what the data reveals.</div><div class="theme-copy" style="color:#c3ccd7">Computation mapped to health and human outcomes.</div></div>
+        <div class="theme-art" style="background:#172a39;border:1px solid #ffffff24;border-radius:8px"><svg viewBox="0 0 180 100" aria-hidden="true"><path d="M0 52 H30 L40 48 49 67 60 22 72 79 84 43 96 54 112 54 121 31 132 67 146 48 158 52 180 52" fill="none" stroke="#62d5c9" stroke-width="2.5"/><path d="M0 20H180M0 50H180M0 80H180" stroke="#ffffff1c"/></svg></div>
+      </div><div class="theme-links"><span style="background:#62d5c9;color:#10202b">SIGNALS</span><span style="background:#233344;color:white">MODELS</span><span style="background:#233344;color:white">IMPACT</span></div>
+    </div><div class="theme-info"><h3>Instrument Panel</h3><p>Technical and data-forward. Dark ink, cool cyan, research graphics and strong contrast.</p><small>Motion: charts respond to filters and section entry.</small></div>
+  </article>
+  <article class="theme-card">
+    <div class="theme-visual" style="background:#fff;color:#252320">
+      <div class="theme-nav"><span>HUMACH RESEARCH</span><span>ISSUE 01　EXPLORE</span></div>
+      <div class="theme-hero"><div><b style="font-size:9px;color:#bd4e2d">A FIELD GUIDE TO HUMACH</b><div class="theme-title">Questions worth building around.</div><div class="theme-copy">Research themes, projects and people in one browsable index.</div></div>
+        <div class="theme-art" style="background:#ede7dd;border-radius:4px"><svg viewBox="0 0 180 100" aria-hidden="true"><circle cx="90" cy="50" r="34" fill="none" stroke="#bd4e2d" stroke-width="1.5"/><circle cx="90" cy="50" r="22" fill="none" stroke="#252320"/><path d="M25 50h130M90 5v90M44 19l92 62M136 19 44 81" stroke="#252320"/><circle cx="90" cy="50" r="6" fill="#bd4e2d"/></svg></div>
+      </div><div class="theme-links"><span style="background:#252320;color:white">QUESTIONS</span><span style="background:#ede7dd">EVIDENCE</span><span style="background:#ede7dd">PEOPLE</span></div>
+    </div><div class="theme-info"><h3>Research Journal</h3><p>Editorial and human, with paper, charcoal, rust, diagrams and photography.</p><small>Motion: restrained diagram annotations; no autoplay-heavy effects.</small></div>
+  </article>
+  <article class="theme-card">
+    <div class="theme-visual" style="background:#f2eff9;color:#28213c">
+      <div class="theme-nav"><span>HUMACH / NEURAL GARDEN</span><span>DISCOVER　GROW</span></div>
+      <div class="theme-hero"><div><b style="font-size:9px;color:#6352a4">INTELLIGENCE IN CONTEXT</b><div class="theme-title">Connections make meaning.</div><div class="theme-copy">Research shaped by people, signals and systems.</div></div>
+        <div class="theme-art" style="background:#dfd9ef;border-radius:50%"><svg viewBox="0 0 180 100" aria-hidden="true"><g fill="none" stroke="#6352a4" stroke-width="1.5"><path d="M28 76 60 54 85 72 111 34 149 55M60 54 65 24 111 34 133 15M85 72 117 88 149 55"/></g><g fill="#e27e66"><circle cx="28" cy="76" r="5"/><circle cx="60" cy="54" r="6"/><circle cx="85" cy="72" r="4"/><circle cx="111" cy="34" r="7"/><circle cx="149" cy="55" r="5"/><circle cx="65" cy="24" r="4"/><circle cx="133" cy="15" r="4"/><circle cx="117" cy="88" r="4"/></g></svg></div>
+      </div><div class="theme-links"><span style="background:#6352a4;color:white">PEOPLE</span><span style="background:#dfd9ef;color:#28213c">SIGNALS</span><span style="background:#e7b69e;color:#28213c">SYSTEMS</span></div>
+    </div><div class="theme-info"><h3>Neural Garden</h3><p>Soft violet, moss and apricot with an interconnected living-systems motif.</p><small>Motion: nodes connect in sequence as visitors explore research.</small></div>
+  </article>
+  <article class="theme-card">
+    <div class="theme-visual" style="background:#171522;color:#faf8ff">
+      <div class="theme-nav"><span>HUMACH / SPECTRUM</span><span>DATA　MODELS　OUTPUT</span></div>
+      <div class="theme-hero"><div><b style="font-size:9px;color:#f49bc8">MULTIMODAL RESEARCH</b><div class="theme-title">Patterns across every signal.</div><div class="theme-copy" style="color:#d4d1e0">From raw observations to useful insight.</div></div>
+        <div class="theme-art" style="background:#252238;border-radius:8px"><svg viewBox="0 0 180 100" aria-hidden="true"><defs><linearGradient id="spectrum" x1="0" x2="1"><stop stop-color="#7de0c3"/><stop offset=".52" stop-color="#9c8af7"/><stop offset="1" stop-color="#f49bc8"/></linearGradient></defs><path d="M0 58 C25 48 35 68 58 50S92 40 110 55 150 65 180 34" fill="none" stroke="url(#spectrum)" stroke-width="5"/><path d="M0 73 C30 61 45 80 70 66S110 59 131 70 160 76 180 55" fill="none" stroke="url(#spectrum)" stroke-width="2" opacity=".65"/><path d="M0 22H180M0 50H180M0 78H180" stroke="#ffffff1a"/></svg></div>
+      </div><div class="theme-links"><span style="background:#7de0c3;color:#171522">SIGNALS</span><span style="background:#9c8af7;color:#171522">MODELS</span><span style="background:#f49bc8;color:#171522">INSIGHT</span></div>
+    </div><div class="theme-info"><h3>Spectrum Lab</h3><p>Expressive gradients are reserved for real multimodal research graphics, on a quiet dark-plum canvas.</p><small>Motion: layered traces move slowly; pause when reduced motion is requested.</small></div>
+  </article>
+  <article class="theme-card">
+    <div class="theme-visual" style="background:#edf5fb;color:#152f49">
+      <div class="theme-nav"><span>HUMACH / BLUEPRINT</span><span>METHODS　PROJECTS</span></div>
+      <div class="theme-hero"><div><b style="font-size:9px;color:#1766a6">FROM QUESTION TO PROTOTYPE</b><div class="theme-title">Make research tangible.</div><div class="theme-copy">A clear map from question to tested system.</div></div>
+        <div class="theme-art" style="background-color:#dcebf5;background-image:linear-gradient(#1766a61a 1px,transparent 1px),linear-gradient(90deg,#1766a61a 1px,transparent 1px);background-size:12px 12px;border:1px solid #a5c7dd"><svg viewBox="0 0 180 100" aria-hidden="true"><g fill="none" stroke="#1766a6" stroke-width="2"><rect x="12" y="32" width="36" height="30"/><rect x="72" y="15" width="38" height="30"/><rect x="128" y="53" width="38" height="30"/><path d="M48 47h24M110 30l28 24M110 42l18 18"/></g><circle cx="48" cy="47" r="3" fill="#ed8a45"/><circle cx="128" cy="60" r="3" fill="#ed8a45"/></svg></div>
+      </div><div class="theme-links"><span style="background:#1766a6;color:white">QUESTION</span><span style="background:#dcebf5;color:#152f49">METHOD</span><span style="background:#ed8a45;color:#152f49">PROTOTYPE</span></div>
+    </div><div class="theme-info"><h3>Blueprint System</h3><p>Bright technical clarity: pale blueprint blue, ink, and a small orange signal for progress and links.</p><small>Motion: process lines trace between research stages on scroll.</small></div>
+  </article>
+  <article class="theme-card">
+    <div class="theme-visual" style="background:#efe9dc;color:#2a2b25">
+      <div class="theme-nav"><span>HUMACH / FIELDWORK</span><span>QUESTIONS　PEOPLE</span></div>
+      <div class="theme-hero"><div><b style="font-size:9px;color:#55734d">RESEARCH IN REAL SETTINGS</b><div class="theme-title">Start with lived experience.</div><div class="theme-copy">People first, then models, tools and evidence.</div></div>
+        <div class="theme-art" style="background:#d8ddca;border-radius:4px"><svg viewBox="0 0 180 100" aria-hidden="true"><path d="M0 78 38 38 68 65 101 18 140 62 166 35 180 48v52H0z" fill="#78916c"/><path d="M0 85 43 60 80 76 120 43 180 72v28H0z" fill="#466547"/><circle cx="126" cy="24" r="12" fill="#db9f69"/></svg></div>
+      </div><div class="theme-links"><span style="background:#466547;color:white">CONTEXT</span><span style="background:#d8ddca;color:#2a2b25">PEOPLE</span><span style="background:#db9f69;color:#2a2b25">EVIDENCE</span></div>
+    </div><div class="theme-info"><h3>Fieldwork</h3><p>Earth, leaf and clay tones put human context ahead of machine imagery; illustrations feel observed, not synthetic.</p><small>Motion: gentle map/diagram reveals only after visitor action.</small></div>
+  </article>
+  <article class="theme-card">
+    <div class="theme-visual" style="background:#241b31;color:#fff8f5">
+      <div class="theme-nav"><span>HUMACH / PULSE</span><span>HEALTH　SIGNALS　IMPACT</span></div>
+      <div class="theme-hero"><div><b style="font-size:9px;color:#ff9c82">HEALTH TECHNOLOGY</b><div class="theme-title">Measure what matters.</div><div class="theme-copy" style="color:#d8cfdf">Signals and systems in service of care.</div></div>
+        <div class="theme-art" style="background:#382746;border-radius:50% 50% 8px 8px"><svg viewBox="0 0 180 100" aria-hidden="true"><path d="M0 55h34l12-2 10-20 16 46 14-58 18 38h22l12-3 12-14 16 27 12-14h16" fill="none" stroke="#ff9c82" stroke-width="3"/><circle cx="104" cy="22" r="3" fill="#8fe2d0"/><circle cx="145" cy="76" r="4" fill="#8fe2d0"/></svg></div>
+      </div><div class="theme-links"><span style="background:#ff9c82;color:#241b31">HEALTH</span><span style="background:#8fe2d0;color:#241b31">SIGNALS</span><span style="background:#382746;color:white">CARE</span></div>
+    </div><div class="theme-info"><h3>Pulse Studio</h3><p>A warmer dark health-tech world: aubergine, coral and mint, with confident signal graphics.</p><small>Motion: pulse responds to focus; no continuous flashing or pulsing.</small></div>
+  </article>
+  <article class="theme-card">
+    <div class="theme-visual" style="background:#f0f0eb;color:#20242b">
+      <div class="theme-nav"><span>HUMACH / CLEAR SIGNAL</span><span>RESEARCH　WORK　PEOPLE</span></div>
+      <div class="theme-hero"><div><b style="font-size:9px;color:#4f619d">COMPUTING WITH PURPOSE</b><div class="theme-title">Clear questions. Useful systems.</div><div class="theme-copy">A direct, approachable guide to the work and the people behind it.</div></div>
+        <div class="theme-art" style="background:#dfe2ea;border-radius:8px"><svg viewBox="0 0 180 100" aria-hidden="true"><rect x="30" y="16" width="120" height="68" rx="7" fill="#f7f7f3"/><rect x="42" y="27" width="38" height="44" rx="4" fill="#4f619d"/><path d="M49 54h7l4-12 7 22 5-13h5" fill="none" stroke="#e9f2d1" stroke-width="2"/><path d="M90 32h45M90 43h34M90 59h45M90 70h27" stroke="#aab1c1" stroke-width="3" stroke-linecap="round"/><circle cx="135" cy="20" r="7" fill="#d88d68"/></svg></div>
+      </div><div class="theme-links"><span style="background:#4f619d;color:white">RESEARCH</span><span style="background:#dfe2ea;color:#20242b">PROJECTS</span><span style="background:#dce8be;color:#20242b">PEOPLE</span></div>
+    </div><div class="theme-info"><h3>Clear Signal</h3><p>Quiet and accessible: soft gray, indigo, and a small green note. More useful interface than visual spectacle.</p><small>Motion: short navigation and filter feedback; otherwise still.</small></div>
+  </article>
+  <article class="theme-card">
+    <div class="theme-visual" style="background:#fff0e8;color:#2e211f">
+      <div class="theme-nav"><span>HUMACH / LUMEN</span><span>IDEAS　PROTOTYPES　IMPACT</span></div>
+      <div class="theme-hero"><div><b style="font-size:9px;color:#a74031">COMPUTATION, MADE VISIBLE</b><div class="theme-title">A brighter way to explore.</div><div class="theme-copy">Discover the ideas, experiments and tools shaping the work.</div></div>
+        <div class="theme-art" style="background:#f3d5c8;border-radius:50%"><svg viewBox="0 0 180 100" aria-hidden="true"><defs><radialGradient id="lumen"><stop stop-color="#ffe781"/><stop offset=".56" stop-color="#ef8569"/><stop offset="1" stop-color="#bd5d82"/></radialGradient></defs><circle cx="92" cy="50" r="32" fill="url(#lumen)"/><g stroke="#a74031" stroke-width="2"><path d="M92 2v20M92 78v20M44 50H14M170 50h-30M58 16l15 20M126 64l15 20M140 15l-16 21M58 84l15-20"/></g></svg></div>
+      </div><div class="theme-links"><span style="background:#a74031;color:white">IDEAS</span><span style="background:#f3d5c8;color:#2e211f">METHODS</span><span style="background:#ffe781;color:#2e211f">IMPACT</span></div>
+    </div><div class="theme-info"><h3>Lumen</h3><p>Warm, energetic and optimistic, using a luminous orb motif to connect computing, health and human outcomes.</p><small>Motion: light expands on entry, then settles; respects reduced motion.</small></div>
+  </article>
+</div>

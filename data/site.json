@@ -1,0 +1,332 @@
+{
+  "brand": {
+    "name": "HUMACH Research",
+    "shortName": "HUMACH",
+    "fullName": "Human-centered Ubiquitous Machine intelligence for Advanced Computing and Health",
+    "tagline": "Research, development, training, and collaboration for intelligent systems with human and societal impact.",
+    "logo": "assets/img/brand/humach-logo-square-256.png",
+    "footerLogo": "assets/img/brand/humach-logo-footer.png",
+    "favicon": "assets/img/brand/humach-favicon-64.png",
+    "appleTouchIcon": "assets/img/brand/humach-apple-touch-icon.png",
+    "email": "humachresearch@gmail.com",
+    "joinUrl": "https://forms.gle/6jkKNA5uRQdnWX7t8"
+  },
+  "seo": {
+    "title": "HUMACH Research | Human-Centered AI, Computing & Health",
+    "description": "Explore HUMACH Research: human-centered AI, advanced computing, health technology, software development, student training, and collaborative research.",
+    "keywords": "HUMACH Research, human-centered AI, advanced computing, health technology, research, software development",
+    "themeColor": "#F2F4F7"
+  },
+  "utilityBar": {
+    "text": "Research · Development · Training · Collaboration",
+    "links": [
+      {
+        "label": "humachresearch@gmail.com",
+        "url": "mailto:humachresearch@gmail.com",
+        "icon": "bi bi-envelope"
+      },
+      {
+        "label": "Join HUMACH",
+        "url": "https://forms.gle/6jkKNA5uRQdnWX7t8",
+        "icon": "bi bi-arrow-up-right"
+      }
+    ]
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "url": "index.html#hero",
+      "page": "home"
+    },
+    {
+      "label": "About",
+      "url": "index.html#about",
+      "page": "home"
+    },
+    {
+      "label": "Research & Build",
+      "url": "research.html",
+      "page": "research",
+      "children": [
+        {
+          "label": "Research Areas",
+          "url": "research.html",
+          "page": "research"
+        },
+        {
+          "label": "Development",
+          "url": "development.html",
+          "page": "development"
+        },
+        {
+          "label": "Projects",
+          "url": "projects.html",
+          "page": "projects"
+        }
+      ]
+    },
+    {
+      "label": "People & Outputs",
+      "url": "publications.html",
+      "page": "publications",
+      "children": [
+        {
+          "label": "Publications",
+          "url": "publications.html",
+          "page": "publications"
+        },
+        {
+          "label": "Team",
+          "url": "team.html",
+          "page": "team"
+        },
+        {
+          "label": "News",
+          "url": "news.html",
+          "page": "news"
+        }
+      ]
+    },
+    {
+      "label": "Opportunities",
+      "url": "opportunities.html",
+      "page": "opportunities"
+    },
+    {
+      "label": "Contact",
+      "url": "contact.html",
+      "page": "contact"
+    }
+  ],
+  "navCta": {
+    "label": "Join HUMACH",
+    "url": "https://forms.gle/6jkKNA5uRQdnWX7t8"
+  },
+  "hero": {
+    "eyebrow": "Research · Development · Training · Collaboration",
+    "title": "HUMACH Research",
+    "lead": "A computer-science research and innovation group connecting human insight, intelligent systems, practical software development, health technology, and student training.",
+    "actions": [
+      {
+        "label": "Explore Research",
+        "url": "research.html",
+        "icon": "bi bi-grid-3x3-gap",
+        "style": "primary"
+      },
+      {
+        "label": "View Projects",
+        "url": "projects.html",
+        "icon": "bi bi-kanban",
+        "style": "outline"
+      },
+      {
+        "label": "Apply / Join",
+        "url": "opportunities.html",
+        "icon": "bi bi-mortarboard",
+        "style": "ghost"
+      }
+    ],
+    "panel": {
+      "label": "HUMACH Operating Model",
+      "title": "Research-to-impact pipeline",
+      "steps": [
+        {
+          "step": "01",
+          "title": "Problem discovery"
+        },
+        {
+          "step": "02",
+          "title": "Research modelling"
+        },
+        {
+          "step": "03",
+          "title": "Prototype development"
+        },
+        {
+          "step": "04",
+          "title": "Publication & deployment"
+        },
+        {
+          "step": "05",
+          "title": "Training & collaboration"
+        }
+      ]
+    }
+  },
+  "snapshot": {
+    "items": [
+      {
+        "step": "01",
+        "title": "Research",
+        "summary": "AI, machine learning, data science, biomedical computing, and intelligent systems."
+      },
+      {
+        "step": "02",
+        "title": "Development",
+        "summary": "Web tools, dashboards, research software, prototypes, and deployable systems."
+      },
+      {
+        "step": "03",
+        "title": "Internships",
+        "summary": "Research training, development training, thesis topics, and guided student projects."
+      },
+      {
+        "step": "04",
+        "title": "Outputs",
+        "summary": "Projects, publications, datasets, software tools, and collaborative deliverables."
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "What is HUMACH?",
+    "title": "A research group designed around people, machines, computing, and health impact.",
+    "body": "HUMACH Research stands for Human-centered Ubiquitous Machine intelligence for Advanced Computing and Health. The group is designed as a modern research and development environment where computer science, AI, software engineering, health technology, and training pathways connect in one ecosystem.",
+    "image": "assets/img/about.jpg",
+    "imageAlt": "Research collaboration and computing workspace",
+    "badgeTitle": "HUMACH",
+    "badgeText": "Human-centered intelligence for real-world systems",
+    "acronym": [
+      {
+        "letter": "H",
+        "word": "Human-centered"
+      },
+      {
+        "letter": "U",
+        "word": "Ubiquitous"
+      },
+      {
+        "letter": "M",
+        "word": "Machine intelligence"
+      },
+      {
+        "letter": "A",
+        "word": "Advanced"
+      },
+      {
+        "letter": "C",
+        "word": "Computing"
+      },
+      {
+        "letter": "H",
+        "word": "Health"
+      }
+    ]
+  },
+  "developmentFeature": {
+    "eyebrow": "Research + Software",
+    "title": "Turning ideas into usable systems.",
+    "body": "HUMACH should not only publish research; it should also build tools, prototypes, dashboards, workflows, and software systems that can support researchers, students, and collaborators.",
+    "actions": [
+      {
+        "label": "Explore Development",
+        "url": "development.html",
+        "icon": "bi bi-code-square",
+        "style": "primary"
+      },
+      {
+        "label": "See Featured Projects",
+        "url": "projects.html",
+        "icon": "bi bi-kanban",
+        "style": "outline"
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Collaborate With HUMACH",
+    "title": "Build research, software, and training pathways with real-world value.",
+    "text": "HUMACH Research welcomes students, developers, researchers, supervisors, universities, and external collaborators interested in computer-science-driven impact.",
+    "actions": [
+      {
+        "label": "Join / Collaborate",
+        "url": "https://forms.gle/6jkKNA5uRQdnWX7t8",
+        "style": "light",
+        "external": true
+      },
+      {
+        "label": "Contact HUMACH",
+        "url": "contact.html",
+        "style": "outline"
+      }
+    ]
+  },
+  "footer": {
+    "about": "Human-centered Ubiquitous Machine intelligence for Advanced Computing and Health.",
+    "tagline": "Research, development, training, and collaboration for intelligent systems with human and societal impact.",
+    "columns": [
+      {
+        "title": "Explore",
+        "links": [
+          {
+            "label": "About HUMACH",
+            "url": "index.html#about"
+          },
+          {
+            "label": "Research Areas",
+            "url": "research.html"
+          },
+          {
+            "label": "Development",
+            "url": "development.html"
+          }
+        ]
+      },
+      {
+        "title": "Outputs",
+        "links": [
+          {
+            "label": "Projects",
+            "url": "projects.html"
+          },
+          {
+            "label": "Publications",
+            "url": "publications.html"
+          },
+          {
+            "label": "Team",
+            "url": "team.html"
+          },
+          {
+            "label": "News",
+            "url": "news.html"
+          }
+        ]
+      },
+      {
+        "title": "Opportunities",
+        "links": [
+          {
+            "label": "Research Internship",
+            "url": "opportunities.html"
+          },
+          {
+            "label": "Development Internship",
+            "url": "opportunities.html"
+          },
+          {
+            "label": "Join HUMACH",
+            "url": "https://forms.gle/6jkKNA5uRQdnWX7t8"
+          }
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          {
+            "label": "Contact HUMACH",
+            "url": "contact.html"
+          },
+          {
+            "label": "Collaboration Gateway",
+            "url": "contact.html#contact-gateway"
+          },
+          {
+            "label": "Email HUMACH",
+            "url": "mailto:humachresearch@gmail.com"
+          }
+        ]
+      }
+    ],
+    "copyright": "HUMACH Research. All Rights Reserved.",
+    "credit": "Research · Development · Training · Collaboration"
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "section": {
+    "title": "Team",
+    "subtitle": "People Behind HUMACH",
+    "description": "HUMACH Research brings together research leadership, collaborators, developers, students, interns, and future alumni through structured research and development pathways.",
+    "link": {
+      "label": "Join HUMACH",
+      "url": "opportunities.html"
+    }
+  },
+  "groups": [
+    {
+      "id": "leadership",
+      "name": "Leadership & Direction",
+      "summary": "Sets the research vision, supervises projects, coordinates collaborations, and ensures that outputs are scientifically meaningful and practically useful.",
+      "icon": "bi bi-compass"
+    },
+    {
+      "id": "research",
+      "name": "Researchers & Collaborators",
+      "summary": "Contribute to literature reviews, experiment design, model development, manuscript preparation, and interdisciplinary research translation.",
+      "icon": "bi bi-mortarboard"
+    },
+    {
+      "id": "development",
+      "name": "Development Contributors",
+      "summary": "Build dashboards, research tools, prototypes, data pipelines, documentation, and reproducible software components.",
+      "icon": "bi bi-code-slash"
+    },
+    {
+      "id": "students-interns",
+      "name": "Students, Interns & Alumni",
+      "summary": "Learn through milestone-based participation, project contribution, portfolio outputs, thesis work, and future alumni pathways.",
+      "icon": "bi bi-people"
+    }
+  ],
+  "items": [
+    {
+      "id": "research-lead",
+      "name": "Emran Ali",
+      "role": "Founder / Research Lead",
+      "group": "Leadership",
+      "category": "leadership",
+      "status": "Active",
+      "statusClass": "active",
+      "image": "assets/img/emran.jpg",
+      "summary": "PhD researcher and research-development lead specialising in AI, ML, deep learning, explainable AI, generative and agentic AI, health informatics, biomedical signal processing, sleep analysis, epilepsy, ageing, and air-quality analytics.",
+      "interests": [
+        "AI",
+        "ML",
+        "Deep Learning",
+        "XAI",
+        "GenAI",
+        "Agentic AI",
+        "Health Informatics",
+        "Biomedical Signal Processing",
+        "EEG",
+        "Hypnogram",
+        "Sleep",
+        "Ageing"
+      ],
+      "projects": [
+        "Sleep dynamics and healthy ageing using hypnograms",
+        "EEG-based epileptic seizure detection and channel optimisation",
+        "Indoor air-temperature and air-quality prediction",
+        "GenAI and agentic AI for health and research workflows"
+      ],
+      "outputs": [
+        "Research supervision",
+        "Publication planning",
+        "Project architecture",
+        "Software and data-pipeline development",
+        "Teaching and training"
+      ],
+      "links": [
+        {
+          "label": "Personal website",
+          "url": "https://emran.humachlab.com"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/wwmemran"
+        },
+        {
+          "label": "Google Scholar",
+          "url": "https://scholar.google.com.au/citations?user=ej8d6LkAAAAJ"
+        }
+      ],
+      "organization": "HUMACH Research",
+      "slug": "emran-ali"
+    },
+    {
+      "id": "research-collaborators",
+      "name": "Researchers & Collaborators",
+      "role": "Research Contributors",
+      "group": "Research",
+      "category": "research",
+      "status": "Open to Collaboration",
+      "statusClass": "matching",
+      "image": "assets/img/ashikur.png",
+      "summary": "Collaborators and researchers working across AI, data science, biomedical computing, human-centered systems, and applied computing projects.",
+      "interests": [
+        "AI",
+        "Data Science",
+        "Biomedical Computing",
+        "Applied Research"
+      ],
+      "projects": [
+        "Literature review support",
+        "Experiment design",
+        "Manuscript and analysis support"
+      ],
+      "outputs": [
+        "Research summaries",
+        "Model evaluation",
+        "Figures and tables",
+        "Paper drafts"
+      ],
+      "links": [],
+      "organization": "HUMACH Research",
+      "slug": "researchers-and-collaborators"
+    },
+    {
+      "id": "development-contributors",
+      "name": "Development Contributors",
+      "role": "Software, Prototype & Tool Builders",
+      "group": "Development",
+      "category": "development",
+      "status": "Recruiting",
+      "statusClass": "open",
+      "image": "",
+      "summary": "Developers contributing to dashboards, research automation tools, web interfaces, APIs, visual analytics, documentation, and prototype systems.",
+      "interests": [
+        "Web Development",
+        "Dashboards",
+        "Research Tools",
+        "Deployment"
+      ],
+      "projects": [
+        "Static and dynamic research websites",
+        "Interactive dashboards",
+        "Reusable data-loader components"
+      ],
+      "outputs": [
+        "GitHub-ready code",
+        "Technical documentation",
+        "Demo pages",
+        "Reusable components"
+      ],
+      "links": [],
+      "organization": "HUMACH Research",
+      "slug": "development-contributors"
+    },
+    {
+      "id": "research-interns",
+      "name": "Research Interns",
+      "role": "Student Research Contributors",
+      "group": "Students & Interns",
+      "category": "internship research students-interns",
+      "status": "Open",
+      "statusClass": "open",
+      "image": "",
+      "summary": "Interns join supervised research tasks such as reading, dataset preparation, experiments, result analysis, and manuscript-support activities.",
+      "interests": [
+        "Research Training",
+        "Machine Learning",
+        "Data Analysis",
+        "Academic Writing"
+      ],
+      "projects": [
+        "Research-area tasks",
+        "Dataset summaries",
+        "Model benchmarking"
+      ],
+      "outputs": [
+        "Annotated bibliography",
+        "Experiment report",
+        "Presentation slides",
+        "Research portfolio item"
+      ],
+      "links": [],
+      "organization": "HUMACH Research",
+      "slug": "research-interns"
+    },
+    {
+      "id": "development-interns",
+      "name": "Development Interns",
+      "role": "Student Developers",
+      "group": "Students & Interns",
+      "category": "internship development students-interns",
+      "status": "Open",
+      "statusClass": "open",
+      "image": "",
+      "summary": "Development interns contribute to frontend pages, data-driven components, project documentation, UI improvements, and research software prototypes.",
+      "interests": [
+        "HTML/CSS/JS",
+        "UI Components",
+        "Data Loading",
+        "Documentation"
+      ],
+      "projects": [
+        "HUMACH website modules",
+        "Project cards",
+        "Publication and team directories"
+      ],
+      "outputs": [
+        "Portfolio-ready feature",
+        "Clean code contribution",
+        "Implementation notes",
+        "Demo screenshots"
+      ],
+      "links": [],
+      "organization": "HUMACH Research",
+      "slug": "development-interns"
+    },
+    {
+      "id": "future-alumni",
+      "name": "Future Alumni Network",
+      "role": "Completed Contributors",
+      "group": "Alumni",
+      "category": "alumni students-interns",
+      "status": "Planned",
+      "statusClass": "planned",
+      "image": "",
+      "summary": "As HUMACH grows, completed interns, students, and collaborators can be listed as alumni with project contributions and outputs.",
+      "interests": [
+        "Alumni",
+        "Mentoring",
+        "Project Legacy"
+      ],
+      "projects": [
+        "Completed internships",
+        "Past thesis projects",
+        "Released prototypes"
+      ],
+      "outputs": [
+        "Contributor archive",
+        "Past project highlights",
+        "Mentor network"
+      ],
+      "links": [],
+      "organization": "HUMACH Research",
+      "slug": "future-alumni-network"
+    }
+  ],
+  "hero": {
+    "eyebrow": "Team",
+    "title": "People, contributors, and collaborators behind HUMACH Research.",
+    "lead": "HUMACH is designed as a growing research and development community where leadership, researchers, developers, interns, students, collaborators, and alumni contribute through clear roles and visible outputs.",
+    "actions": [
+      {
+        "label": "Explore Team",
+        "url": "#team-directory",
+        "icon": "bi bi-people",
+        "style": "light"
+      },
+      {
+        "label": "Join a Pathway",
+        "url": "opportunities.html",
+        "icon": "bi bi-person-plus",
+        "style": "outline"
+      }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Team Philosophy",
+    "title": "A research group should show not only people, but also roles, outputs, and contribution pathways.",
+    "body": "The HUMACH team page is structured to support current members and future contributors. It separates leadership, research, development, internship, collaboration, and alumni roles so the website can grow without redesigning the page every time a new contributor joins.",
+    "cards": [
+      {
+        "icon": "bi bi-person-badge",
+        "title": "Role-aware",
+        "summary": "Profiles identify how each contributor participates in research, development, training, or collaboration."
+      },
+      {
+        "icon": "bi bi-diagram-3",
+        "title": "Connected",
+        "summary": "Team members can later connect to projects, research areas, outputs, and publications."
+      },
+      {
+        "icon": "bi bi-clipboard-data",
+        "title": "Output-driven",
+        "summary": "Contributor cards highlight visible outputs such as reports, code, figures, prototypes, and papers."
+      },
+      {
+        "icon": "bi bi-graph-up-arrow",
+        "title": "Growth-ready",
+        "summary": "The page supports future interns, students, alumni, and external collaborators."
+      }
+    ]
+  },
+  "groupsSection": {
+    "eyebrow": "Team Groups",
+    "title": "How HUMACH contributors are organized",
+    "lead": ""
+  },
+  "cta": {
+    "eyebrow": "Join the Team",
+    "title": "Contribute to HUMACH as a researcher, developer, intern, student, or collaborator.",
+    "text": "Use the opportunities page to choose the most suitable pathway and express your interest in research, development, thesis work, or collaboration.",
+    "actions": [
+      {
+        "label": "View Opportunities",
+        "url": "opportunities.html",
+        "style": "light"
+      },
+      {
+        "label": "Contact HUMACH",
+        "url": "contact.html",
+        "style": "outline"
+      }
+    ]
+  }
+}
