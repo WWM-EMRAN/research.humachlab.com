@@ -48,6 +48,20 @@ class SiteContractTests(unittest.TestCase):
                 with self.subTest(path=path.relative_to(ROOT)):
                     self.assertNotIn(old_address, content)
 
+    def test_lab_name_expansion_uses_healthcare_everywhere(self):
+        expected = "Human-centered Ubiquitous Machine intelligence for Advanced Computing and Healthcare"
+        previous = "Human-centered Ubiquitous Machine intelligence for Advanced Computing and " + "Health"
+        site = json.loads((DATA / "site.json").read_text(encoding="utf-8"))
+        self.assertEqual(site["brand"]["fullName"], expected)
+        text_extensions = {".html", ".json", ".md", ".txt", ".xml"}
+        for path in ROOT.rglob("*"):
+            if not path.is_file() or path.suffix.lower() not in text_extensions:
+                continue
+            content = path.read_text(encoding="utf-8")
+            with self.subTest(path=path.relative_to(ROOT)):
+                self.assertNotIn(previous + ".", content)
+                self.assertNotIn(previous + '"', content)
+
     def test_each_public_page_has_static_seo_metadata(self):
         for page in PAGES:
             with self.subTest(page=page):

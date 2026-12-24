@@ -12,7 +12,7 @@ This version keeps the HUMACH brand identity and expands the homepage into a ful
 
 ```text
 HUMACH Research
-Human-centered Ubiquitous Machine intelligence for Advanced Computing and Health
+Human-centered Ubiquitous Machine intelligence for Advanced Computing and Healthcare
 ```
 
 ## Homepage Goal

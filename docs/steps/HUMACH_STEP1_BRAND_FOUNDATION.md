@@ -12,7 +12,7 @@ This step creates the visual and textual foundation for the redesigned HUMACH Re
 
 **Short Name:** HUMACH Research
 
-**Full Name:** Human-centered Ubiquitous Machine intelligence for Advanced Computing and Health
+**Full Name:** Human-centered Ubiquitous Machine intelligence for Advanced Computing and Healthcare
 
 **Brand Positioning:** A computer-science research and development group focused on human-centered AI, ubiquitous machine intelligence, advanced computing, health technology, training, internships, and collaboration.
 
@@ -26,7 +26,7 @@ Updated the main homepage and site identity to use:
 
 ```text
 HUMACH Research
-Human-centered Ubiquitous Machine intelligence for Advanced Computing and Health
+Human-centered Ubiquitous Machine intelligence for Advanced Computing and Healthcare
 ```
 
 The hero section now clearly introduces HUMACH as a research, development, training, and collaboration platform.
@@ -95,7 +95,7 @@ The new hero section includes:
 
 ```text
 HUMACH Research
-Human-centered Ubiquitous Machine intelligence for Advanced Computing and Health
+Human-centered Ubiquitous Machine intelligence for Advanced Computing and Healthcare
 Research · Development · Training · Collaboration
 ```
 

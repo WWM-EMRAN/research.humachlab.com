@@ -2,7 +2,7 @@
   "brand": {
     "name": "HUMACH Research",
     "shortName": "HUMACH",
-    "fullName": "Human-centered Ubiquitous Machine intelligence for Advanced Computing and Health",
+    "fullName": "Human-centered Ubiquitous Machine intelligence for Advanced Computing and Healthcare",
     "tagline": "Research, development, training, and collaboration for intelligent systems with human and societal impact.",
     "logo": "assets/img/brand/humach-logo-square-256.png",
     "footerLogo": "assets/img/brand/humach-logo-footer.png",
@@ -180,7 +180,7 @@
   "about": {
     "eyebrow": "What is HUMACH?",
     "title": "A research group designed around people, machines, computing, and health impact.",
-    "body": "HUMACH Research stands for Human-centered Ubiquitous Machine intelligence for Advanced Computing and Health. The group is designed as a modern research and development environment where computer science, AI, software engineering, health technology, and training pathways connect in one ecosystem.",
+    "body": "HUMACH Research stands for Human-centered Ubiquitous Machine intelligence for Advanced Computing and Healthcare. The group is designed as a modern research and development environment where computer science, AI, software engineering, health technology, and training pathways connect in one ecosystem.",
     "image": "assets/img/about.jpg",
     "imageAlt": "Research collaboration and computing workspace",
     "badgeTitle": "HUMACH",
@@ -250,7 +250,7 @@
     ]
   },
   "footer": {
-    "about": "Human-centered Ubiquitous Machine intelligence for Advanced Computing and Health.",
+    "about": "Human-centered Ubiquitous Machine intelligence for Advanced Computing and Healthcare.",
     "tagline": "Research, development, training, and collaboration for intelligent systems with human and societal impact.",
     "columns": [
       {

@@ -8,7 +8,7 @@ This update applies three user-requested changes to the HUMACH Research static w
 
 The full lab name was updated across public pages and project documentation to use the selected case-sensitive version:
 
-> Human-centered Ubiquitous Machine intelligence for Advanced Computing and Health
+> Human-centered Ubiquitous Machine intelligence for Advanced Computing and Healthcare
 
 This was applied to page titles, header brand subtitles, hero text, footer descriptions, member details pages, and documentation references.
 

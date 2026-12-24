@@ -1,6 +1,6 @@
 # HUMACH Research
 
-Static, JSON-driven website for Human-centered Ubiquitous Machine intelligence for Advanced Computing and Health.
+Static, JSON-driven website for Human-centered Ubiquitous Machine intelligence for Advanced Computing and Healthcare.
 
 ## Pages
 
