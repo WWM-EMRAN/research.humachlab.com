@@ -25,6 +25,7 @@ html[data-theme="light"] {
   --color-muted-foreground: #46515c;
   --color-border: #d3d7d6;
   --color-footer: #303944;
+  --color-utility-ink: #ffffff;
   --color-on-primary: #ffffff;
   --color-on-accent: #20242b;
   --color-hero-ink: #20242b;
@@ -46,6 +47,7 @@ html[data-theme="dark"] {
   --color-muted-foreground: #e0d7e5;
   --color-border: #594662;
   --color-footer: #1b1524;
+  --color-utility-ink: #fff8f5;
   --color-on-primary: #241b31;
   --color-on-accent: #241b31;
   --color-hero-ink: #fff8f5;
@@ -69,7 +71,7 @@ button, a { touch-action: manipulation; }
 .skip-link { position: fixed; z-index: 30; top: -4rem; left: 1rem; padding: .75rem 1rem; color: var(--color-foreground); background: var(--color-surface); border-radius: var(--radius-control); }
 .skip-link:focus { top: 1rem; }
 
-.utility { color: var(--color-on-primary); background: var(--color-footer); font-size: .78rem; }
+.utility { color: var(--color-utility-ink); background: var(--color-footer); font-size: .78rem; }
 .utility .wrap, .utility .wrap > div { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 38px; }
 .utility a { display: inline-flex; align-items: center; min-height: 38px; color: inherit; text-decoration: none; }
 .site-header { position: sticky; z-index: 20; top: 0; color: var(--color-foreground); background: color-mix(in srgb, var(--color-background) 93%, transparent); border-bottom: 1px solid var(--color-border); backdrop-filter: blur(14px); }

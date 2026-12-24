@@ -90,6 +90,12 @@ class SiteContractTests(unittest.TestCase):
         self.assertIn("#8fe2d0", css.lower())
         self.assertNotIn("#d8f05a", css.lower())
 
+    def test_preheader_text_has_contrast_in_both_themes(self):
+        css = (ROOT / "assets/css/humach-design.css").read_text(encoding="utf-8")
+        self.assertIn("--color-utility-ink: #ffffff", css)
+        self.assertIn("--color-utility-ink: #fff8f5", css)
+        self.assertIn(".utility { color: var(--color-utility-ink);", css)
+
     def test_theme_control_is_available_on_every_active_page(self):
         for page in PAGES:
             with self.subTest(page=page):
