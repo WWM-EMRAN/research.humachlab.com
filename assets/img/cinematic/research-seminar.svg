@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+  <title id="title">Research seminar and knowledge sharing</title>
+  <desc id="desc">A researcher presents machine-learning plots to a small seminar audience.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#19263a"/><stop offset="1" stop-color="#080d16"/></linearGradient><linearGradient id="screen" x2="1" y2="1"><stop stop-color="#1a3146"/><stop offset="1" stop-color="#0b1622"/></linearGradient></defs>
+  <rect width="960" height="640" rx="24" fill="url(#bg)"/>
+  <circle cx="480" cy="34" r="230" fill="#ff8a42" opacity=".07"/>
+  <rect x="256" y="95" width="626" height="338" rx="13" fill="#30445b" stroke="#657d94" stroke-width="3"/>
+  <rect x="276" y="115" width="586" height="298" rx="6" fill="url(#screen)"/>
+  <rect x="309" y="147" width="207" height="12" rx="5" fill="#d6e1eb" opacity=".83"/>
+  <path d="M311 190h183m-183 15h134" stroke="#9eb0c2" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+  <rect x="311" y="229" width="235" height="146" rx="5" fill="#122438"/>
+  <path d="M329 344l32-31 25 14 31-49 29 34 31-16 49 24" fill="none" stroke="#6fc8ff" stroke-width="4"/>
+  <path d="M328 357h200" stroke="#70869d" stroke-width="2"/>
+  <rect x="574" y="229" width="255" height="146" rx="5" fill="#122438"/>
+  <path d="M597 344h36v-44h36v20h36v-58h36v82h36v-28h36" fill="none" stroke="#ff8a42" stroke-width="4"/>
+  <path d="M550 434h43l20 38H532z" fill="#293e54"/>
+  <path d="M123 492c3-62 28-98 68-98 42 0 67 36 71 98" fill="#28445d"/>
+  <path d="M151 365c0-39 18-62 48-62 31 0 49 24 49 60 0 36-22 60-49 60-27 0-48-23-48-58z" fill="#bc805e"/>
+  <path d="M146 354c-2-39 16-65 52-67 34-2 53 19 54 56-22-3-39-17-47-32-12 17-30 28-59 30z" fill="#17283b"/>
+  <path d="M199 421l65-25 12 98H97l14-98z" fill="#3b6785"/>
+  <path d="M265 405l53-25" stroke="#c78560" stroke-width="9" stroke-linecap="round"/>
+  <path d="M318 380l37-35" stroke="#c78560" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#1a2b3d"><path d="M353 526c4-50 22-78 53-78 30 0 49 29 51 78z"/><path d="M478 535c4-61 28-94 63-94 36 0 58 35 61 94z"/><path d="M631 529c4-53 24-82 55-82 32 0 51 30 54 82z"/><path d="M768 535c3-47 21-72 49-72 28 0 44 27 47 72z"/></g>
+  <g fill="#b37b5d"><circle cx="406" cy="438" r="21"/><circle cx="541" cy="429" r="24"/><circle cx="686" cy="438" r="22"/><circle cx="815" cy="459" r="19"/></g>
+  <path d="M0 540h960v100H0z" fill="#0b121d" opacity=".8"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH research prism emblem</title>
+  <desc id="desc">Six research disciplines refract through a shared human-centered intelligence prism.</desc>
+  <path d="M90 12 156 50v80l-66 38-66-38V50z" fill="#17394c"/>
+  <path d="M90 25 144 56v68l-54 31-54-31V56z" fill="#214f64"/>
+  <path d="m90 25 27 45-27 20zm54 31-54 34 54 34zm0 68-54-34v65zm-54 31v-65l-54 34zm-54-34 54-34-54-31zm0-65 54 31V25z" fill="#62c4c0" opacity=".72"/>
+  <path d="M90 62 117 78v24l-27 16-27-16V78z" fill="#fff0d4" stroke="#f0a06f" stroke-width="4"/>
+  <circle cx="90" cy="82" r="6" fill="#17394c"/>
+  <path d="M76 103c2-9 6-13 14-13s12 4 14 13" fill="none" stroke="#17394c" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#f0a06f"><circle cx="90" cy="25" r="4"/><circle cx="144" cy="56" r="4"/><circle cx="144" cy="124" r="4"/><circle cx="90" cy="155" r="4"/><circle cx="36" cy="124" r="4"/><circle cx="36" cy="56" r="4"/></g>
+</svg>

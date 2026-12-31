@@ -4,18 +4,18 @@
     "shortName": "HUMACH",
     "fullName": "Human-centered Ubiquitous Machine intelligence for Advanced Computing and Healthcare",
     "tagline": "Research, development, training, and collaboration for intelligent systems with human and societal impact.",
-    "logo": "assets/img/brand/humach-logo-square-256.png",
-    "footerLogo": "assets/img/brand/humach-logo-footer.png",
+    "logo": "assets/img/brand/humach-learning-chip.svg",
+    "footerLogo": "assets/img/brand/humach-learning-chip.svg",
     "favicon": "assets/img/brand/humach-favicon-64.png",
     "appleTouchIcon": "assets/img/brand/humach-apple-touch-icon.png",
     "email": "humachresearch@gmail.com",
     "joinUrl": "https://forms.gle/6jkKNA5uRQdnWX7t8"
   },
   "seo": {
-    "title": "HUMACH Research | Human-Centered AI, Computing & Health",
+    "title": "HUMACH Research | Human-Centered AI, Computing & Healthcare",
     "description": "Explore HUMACH Research: human-centered AI, advanced computing, health technology, software development, student training, and collaborative research.",
     "keywords": "HUMACH Research, human-centered AI, advanced computing, health technology, research, software development",
-    "themeColor": "#F2F4F7"
+    "themeColor": "#FFFFFF"
   },
   "utilityBar": {
     "text": "Research · Development · Training · Collaboration",
@@ -103,6 +103,8 @@
     "url": "https://forms.gle/6jkKNA5uRQdnWX7t8"
   },
   "hero": {
+    "image": "assets/img/cinematic/research-people.svg",
+    "imageAlt": "Researchers and students collaborating around a data visualization",
     "eyebrow": "Research · Development · Training · Collaboration",
     "title": "HUMACH Research",
     "lead": "A computer-science research and innovation group connecting human insight, intelligent systems, practical software development, health technology, and student training.",
@@ -181,8 +183,8 @@
     "eyebrow": "What is HUMACH?",
     "title": "A research group designed around people, machines, computing, and health impact.",
     "body": "HUMACH Research stands for Human-centered Ubiquitous Machine intelligence for Advanced Computing and Healthcare. The group is designed as a modern research and development environment where computer science, AI, software engineering, health technology, and training pathways connect in one ecosystem.",
-    "image": "assets/img/about.jpg",
-    "imageAlt": "Research collaboration and computing workspace",
+    "image": "assets/img/cinematic/research-health-ai.svg",
+    "imageAlt": "Biomedical researcher reviewing sleep-study signals and model plots",
     "badgeTitle": "HUMACH",
     "badgeText": "Human-centered intelligence for real-world systems",
     "acronym": [
@@ -208,7 +210,7 @@
       },
       {
         "letter": "H",
-        "word": "Health"
+        "word": "Healthcare"
       }
     ]
   },
@@ -330,3 +332,4 @@
     "credit": "Research · Development · Training · Collaboration"
   }
 }
+

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH research lens emblem</title>
+  <desc id="desc">A central research lens brings six forms of data and inquiry into focus around a human-centered intelligence core.</desc>
+  <path d="M90 14a60 60 0 0 1 52 30l-18 11a39 39 0 0 0-34-20zm52 30a60 60 0 0 1 0 60l-18-11a39 39 0 0 0 0-38zm0 60a60 60 0 0 1-52 30v-21a39 39 0 0 0 34-20zm-52 30a60 60 0 0 1-52-30l18-11a39 39 0 0 0 34 20zM38 104a60 60 0 0 1 0-60l18 11a39 39 0 0 0 0 38zm0-60A60 60 0 0 1 90 14v21a39 39 0 0 0-34 20z" fill="#62c4c0"/>
+  <circle cx="90" cy="90" r="37" fill="#17394c" stroke="#f0a06f" stroke-width="4"/>
+  <circle cx="90" cy="82" r="7" fill="#fff0d4"/>
+  <path d="M74 105c2-11 7-16 16-16s14 5 16 16" fill="none" stroke="#fff0d4" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#f0a06f">
+    <circle cx="90" cy="18" r="5"/><circle cx="152" cy="54" r="5"/><circle cx="152" cy="126" r="5"/>
+    <circle cx="90" cy="162" r="5"/><circle cx="28" cy="126" r="5"/><circle cx="28" cy="54" r="5"/>
+  </g>
+</svg>

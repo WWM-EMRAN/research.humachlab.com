@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH AI research lab petri dish mark</title>
+  <desc id="desc">A scientific culture dish holds an experimental neural network, representing a lab studying and developing AI.</desc>
+  <circle cx="80" cy="78" r="58" fill="#17394c"/>
+  <circle cx="80" cy="78" r="48" fill="#fff0d4" stroke="#62c4c0" stroke-width="4"/>
+  <path d="M49 91c13-4 21-13 31-26 10 13 18 22 31 26m-62 0c15 12 47 12 62 0m-31-26v46m-31-20h62" fill="none" stroke="#17394c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#f0a06f" stroke="#17394c" stroke-width="2">
+    <circle cx="49" cy="91" r="6"/><circle cx="80" cy="65" r="7"/><circle cx="111" cy="91" r="6"/>
+    <circle cx="49" cy="91" r="1"/><circle cx="65" cy="101" r="5"/><circle cx="95" cy="101" r="5"/><circle cx="111" cy="91" r="1"/>
+  </g>
+  <path d="M80 20v10m0 96v12M22 78h10m96 0h10" stroke="#f0a06f" stroke-width="4" stroke-linecap="round"/>
+</svg>

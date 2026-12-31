@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Neural profile logo concept</title>
+  <desc id="desc">A human profile made from a neural network, with a warm central node.</desc>
+  <defs>
+    <linearGradient id="profile" x1="34" y1="28" x2="124" y2="130" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#55c3d2"/>
+      <stop offset="1" stop-color="#3476bd"/>
+    </linearGradient>
+    <linearGradient id="core" x1="64" y1="57" x2="101" y2="104" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffd18b"/>
+      <stop offset="1" stop-color="#f28a68"/>
+    </linearGradient>
+  </defs>
+  <path d="M67 127H40l9-14c-9-9-15-22-15-36 0-30 23-54 52-54 28 0 49 22 49 49 0 18-9 30-24 37-7 4-10 9-11 18H67z"
+        fill="#17394c" stroke="#17394c" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M53 102c-5-7-8-16-8-25 0-23 18-42 41-42 22 0 39 17 39 38 0 14-7 23-20 30-9 5-13 12-14 23H59l5-13z"
+        fill="url(#profile)"/>
+  <g fill="none" stroke="#d8f4ee" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <path d="m60 57 19 10 18-12 17 11M51 80l20-4 8 18 20-4 16 11M60 108l19-14 20 8 15-20M79 67l-8 9M97 55l1 22M71 76l8-9m12 27 8-17"/>
+  </g>
+  <g fill="#eafffa" stroke="#17394c" stroke-width="2">
+    <circle cx="60" cy="57" r="5"/><circle cx="79" cy="67" r="5"/><circle cx="97" cy="55" r="5"/>
+    <circle cx="114" cy="66" r="5"/><circle cx="51" cy="80" r="5"/><circle cx="71" cy="76" r="5"/>
+    <circle cx="79" cy="94" r="5"/><circle cx="99" cy="90" r="5"/><circle cx="116" cy="101" r="5"/>
+    <circle cx="60" cy="108" r="5"/><circle cx="79" cy="94" r="5"/><circle cx="99" cy="102" r="5"/>
+  </g>
+  <circle cx="97" cy="78" r="10" fill="url(#core)" stroke="#17394c" stroke-width="3"/>
+</svg>

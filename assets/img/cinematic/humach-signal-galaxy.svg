@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH signal galaxy</title>
+  <desc id="desc">An abstract field of blue and amber research signals expands from a bright point into a connected spiral.</desc>
+  <defs>
+    <radialGradient id="space" cx="64%" cy="46%" r="78%">
+      <stop stop-color="#172c56"/>
+      <stop offset=".48" stop-color="#10192f"/>
+      <stop offset="1" stop-color="#090d19"/>
+    </radialGradient>
+    <radialGradient id="flare">
+      <stop stop-color="#f9b178" stop-opacity=".9"/>
+      <stop offset=".18" stop-color="#7ccfff" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#7ccfff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="thread" x1="0" x2="1">
+      <stop stop-color="#63bbff" stop-opacity="0"/>
+      <stop offset=".38" stop-color="#63bbff" stop-opacity=".72"/>
+      <stop offset=".72" stop-color="#f5a76d" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#63bbff" stop-opacity=".15"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#space)"/>
+  <circle cx="1080" cy="438" r="360" fill="url(#flare)" opacity=".36"/>
+  <path d="M85 482C353 496 501 392 698 441s263 191 469 124c195-63 155-241 12-272-146-31-267 77-226 170 37 84 181 77 267 5 75-63 99-150 197-176"
+        fill="none" stroke="url(#thread)" stroke-width="2"/>
+  <path d="M352 520c172-151 367-145 494-49 97 74 143 184 276 151 120-30 171-139 240-249"
+        fill="none" stroke="#68bfff" stroke-opacity=".3" stroke-width="1"/>
+  <path d="M565 365c137 143 283 246 427 189 95-38 160-146 269-124 67 14 118 74 165 143"
+        fill="none" stroke="#f3a875" stroke-opacity=".44" stroke-width="1.4"/>
+  <g fill="#77c9ff">
+    <circle cx="292" cy="458" r="2"/><circle cx="383" cy="447" r="3"/><circle cx="471" cy="409" r="2"/>
+    <circle cx="551" cy="413" r="4"/><circle cx="615" cy="455" r="2"/><circle cx="705" cy="477" r="3"/>
+    <circle cx="787" cy="439" r="2"/><circle cx="858" cy="365" r="4"/><circle cx="923" cy="322" r="2"/>
+    <circle cx="1000" cy="343" r="3"/><circle cx="1065" cy="400" r="2"/><circle cx="1124" cy="469" r="4"/>
+    <circle cx="1192" cy="507" r="2"/><circle cx="1266" cy="471" r="3"/><circle cx="1320" cy="398" r="2"/>
+    <circle cx="1390" cy="329" r="4"/><circle cx="1462" cy="316" r="2"/>
+  </g>
+  <g fill="#f4aa75">
+    <circle cx="667" cy="516" r="2"/><circle cx="753" cy="535" r="3"/><circle cx="837" cy="536" r="2"/>
+    <circle cx="915" cy="515" r="3"/><circle cx="982" cy="474" r="2"/><circle cx="1050" cy="457" r="3"/>
+    <circle cx="1160" cy="365" r="2"/><circle cx="1223" cy="323" r="3"/><circle cx="1300" cy="309" r="2"/>
+    <circle cx="1375" cy="336" r="3"/><circle cx="1454" cy="390" r="2"/>
+  </g>
+  <g fill="#dff4ff" opacity=".65">
+    <circle cx="987" cy="222" r="1.5"/><circle cx="1269" cy="236" r="1.5"/><circle cx="1491" cy="490" r="1.5"/>
+    <circle cx="1103" cy="652" r="1.5"/><circle cx="882" cy="658" r="1.5"/><circle cx="729" cy="303" r="1.5"/>
+    <circle cx="1421" cy="595" r="1.5"/><circle cx="1201" cy="186" r="1.5"/><circle cx="1522" cy="257" r="1.5"/>
+  </g>
+  <circle cx="1080" cy="438" r="72" fill="#65bdff" opacity=".12" filter="url(#glow)"/>
+  <circle cx="1080" cy="438" r="8" fill="#ffd5a5"/>
+  <circle cx="1080" cy="438" r="3.5" fill="#fff"/>
+</svg>

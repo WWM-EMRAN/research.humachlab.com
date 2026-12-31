@@ -201,6 +201,8 @@
     }
   ],
   "hero": {
+    "image": "assets/img/cinematic/research-people.svg",
+    "imageAlt": "Students and researchers collaborating around a data visualization",
     "eyebrow": "Contact & Collaboration",
     "title": "Start a research, development, internship, or collaboration conversation with HUMACH.",
     "lead": "This page directs students, researchers, developers, supervisors, collaborators, and partner organizations to the right HUMACH pathway.",

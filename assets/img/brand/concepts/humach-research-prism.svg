@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 160" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH research prism mark</title>
+  <desc id="desc">Diverse research data streams converge through an analytical prism and emerge as a clear measured insight.</desc>
+  <path d="M16 41c17 0 26 7 40 14 11 6 18 9 30 9m-70-7c17 0 26 7 40 14 11 6 18 9 30 9m-70-7c17 0 26 7 40 14 11 6 18 9 30 9m-70-7c17 0 26 7 40 14 11 6 18 9 30 9" fill="none" stroke="#4f96c3" stroke-width="3" stroke-linecap="round"/>
+  <path d="M16 41c17 0 26 7 40 14 11 6 18 9 30 9m-70 20c17 0 26 7 40 14 11 6 18 9 30 9" fill="none" stroke="#62c4c0" stroke-width="3" stroke-linecap="round"/>
+  <path d="M89 45 125 80 89 115 53 80z" fill="#17394c" stroke="#17394c" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M89 55 115 80 89 105 63 80z" fill="#62c4c0"/>
+  <path d="M89 64 105 80 89 96 73 80z" fill="#fff0d4"/>
+  <path d="m89 72 8 8-8 8-8-8z" fill="#f0a06f"/>
+  <path d="M125 80h16m-16 0 12-20m-12 20 12 20m-12-20 25-17m-25 17 25 17" fill="none" stroke="#17394c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M141 80h16m-20-20 12-7m-12 47 12 7" fill="none" stroke="#f0a06f" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#17394c"><circle cx="157" cy="63" r="4"/><circle cx="157" cy="97" r="4"/><circle cx="157" cy="80" r="4"/></g>
+  <path d="M17 36v88m0-44h9" fill="none" stroke="#17394c" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="17" cy="80" r="5" fill="#f0a06f"/>
+</svg>

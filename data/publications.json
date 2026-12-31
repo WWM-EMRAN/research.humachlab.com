@@ -11,6 +11,8 @@
   "items": [
     {
       "id": "sleep-disorder-transition-features",
+      "image": "assets/img/cinematic/scholarly-work.svg",
+      "imageAlt": "Research journal, plotted notebook, and scholarly work desk",
       "title": "Hypnogram Transition Features for Sleep Disorder Screening",
       "authors": [
         "HUMACH Research Team"
@@ -676,6 +678,8 @@
     }
   ],
   "hero": {
+    "image": "assets/img/cinematic/scholarly-work.svg",
+    "imageAlt": "Research journal, plotted notebook, and scholarly work desk",
     "eyebrow": "Publications",
     "title": "Scholarly outputs, technical reports, software papers, and student research evidence.",
     "lead": "The HUMACH publications page is designed as a structured output directory. It can later hold verified journal articles, conference papers, preprints, software papers, datasets, technical reports, posters, and student outputs.",

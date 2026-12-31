@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH AI research lab flask mark</title>
+  <desc id="desc">A laboratory flask containing a connected neural network, representing an AI-based research lab.</desc>
+  <path d="M61 18h38v10H61zM69 28v35L39 111c-7 12 1 25 15 25h52c14 0 22-13 15-25L91 63V28" fill="#17394c" stroke="#17394c" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M74 34h20v33l13 22H53l13-22V34z" fill="#fff0d4"/>
+  <path d="M49 96h62l12 20c4 7 0 13-8 13H45c-8 0-12-6-8-13z" fill="#62c4c0"/>
+  <path d="M57 105h46m-36-15 18 10 15-10m-15 10v14m-18 0 18-14 18 14" fill="none" stroke="#17394c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#f0a06f" stroke="#17394c" stroke-width="2.5">
+    <circle cx="67" cy="90" r="5"/><circle cx="85" cy="100" r="5"/><circle cx="100" cy="90" r="5"/>
+    <circle cx="67" cy="114" r="5"/><circle cx="103" cy="114" r="5"/>
+  </g>
+  <path d="M80 16v-5m-28 18h-8m64 0h8" stroke="#f0a06f" stroke-width="4" stroke-linecap="round"/>
+</svg>

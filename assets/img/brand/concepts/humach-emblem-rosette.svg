@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH research rosette</title>
+  <desc id="desc">Six distinct research petals form one living emblem around a human-centered core.</desc>
+  <g stroke="#17394c" stroke-width="3">
+    <path d="M90 83C61 78 55 52 78 25c8-9 16 0 17 11z" fill="#62c4c0"/>
+    <path d="M98 86c4-29 30-35 57-12 9 8 0 16-11 17z" fill="#fff0d4"/>
+    <path d="M98 94c29 4 35 30 12 57-8 9-16 0-17-11z" fill="#62c4c0"/>
+    <path d="M82 98c-4 29-30 35-57 12-9-8 0-16 11-17z" fill="#fff0d4"/>
+    <path d="M82 82c-24-17-17-43 13-57 11-5 15 7 10 17z" fill="#4f96c3"/>
+    <path d="M98 82c17-24 43-17 57 13 5 11-7 15-17 10z" fill="#f0a06f"/>
+  </g>
+  <circle cx="90" cy="90" r="25" fill="#17394c" stroke="#f0a06f" stroke-width="4"/>
+  <circle cx="90" cy="84" r="6" fill="#fff0d4"/>
+  <path d="M78 103c2-8 6-12 12-12s10 4 12 12" fill="none" stroke="#fff0d4" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#17394c"><circle cx="89" cy="39" r="3"/><circle cx="136" cy="67" r="3"/><circle cx="119" cy="132" r="3"/><circle cx="61" cy="132" r="3"/><circle cx="44" cy="67" r="3"/><circle cx="90" cy="141" r="3"/></g>
+</svg>

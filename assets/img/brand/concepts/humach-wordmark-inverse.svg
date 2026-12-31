@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 182" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH Research Lab inverse wordmark concept</title>
+  <desc id="desc">A typographic HUMACH logo for dark backgrounds, with a clear research descriptor.</desc>
+  <text x="10" y="91" fill="#f5f1e7" font-family="Georgia, 'Times New Roman', serif" font-size="96" font-weight="700" letter-spacing="-5">HUMA</text>
+  <text x="340" y="91" fill="#f09a76" font-family="Aptos, 'Segoe UI', Arial, sans-serif" font-size="92" font-weight="750" letter-spacing="-4">CH</text>
+  <path d="M14 110h728" stroke="#3a5863" stroke-width="2"/>
+  <circle cx="18" cy="139" r="4" fill="#f09a76"/>
+  <text x="31" y="145" fill="#c4d8d2" font-family="Aptos, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3.2">RESEARCH LAB</text>
+  <text x="31" y="170" fill="#9fb5b3" font-family="Aptos, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.05">HUMAN-CENTERED AI · COMPUTING · HEALTH</text>
+</svg>

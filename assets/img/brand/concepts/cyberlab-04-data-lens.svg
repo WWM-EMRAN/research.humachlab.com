@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t d">
+  <title id="t">Cyberlab data lens</title><desc id="d">A neon research lens reveals a rising data signal.</desc>
+  <circle cx="64" cy="64" r="58" fill="#0a1026" stroke="#283968" stroke-width="3"/>
+  <circle cx="55" cy="54" r="30" fill="#101b3c" stroke="#39e7ff" stroke-width="5"/>
+  <path d="m77 77 26 26" stroke="#ff4fb6" stroke-width="9" stroke-linecap="round"/>
+  <path d="M37 66V51m12 15V58m12 8V45m12 21V38" stroke="#39e7ff" stroke-width="5" stroke-linecap="round"/>
+  <path d="m37 48 12 6 12-12 12-8" fill="none" stroke="#ffb35c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#ffb35c"><circle cx="37" cy="48" r="3"/><circle cx="49" cy="54" r="3"/><circle cx="61" cy="42" r="3"/><circle cx="73" cy="34" r="3"/></g>
+</svg>

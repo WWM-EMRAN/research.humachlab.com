@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH research compass emblem</title>
+  <desc id="desc">Six research directions orient toward a human-centered point of discovery.</desc>
+  <path d="M90 12 108 70l58 20-58 20-18 58-18-58-58-20 58-20z" fill="#17394c"/>
+  <path d="m90 28 12 44 44 18-44 18-12 44-12-44-44-18 44-18z" fill="#214f64" stroke="#62c4c0" stroke-width="3" stroke-linejoin="round"/>
+  <path d="m90 52 13 25-13 13-13-13z" fill="#f0a06f"/>
+  <path d="m90 128-13-25 13-13 13 13z" fill="#fff0d4"/>
+  <path d="m52 90 25-13 13 13-13 13z" fill="#62c4c0"/>
+  <path d="m128 90-25 13-13-13 13-13z" fill="#4f96c3"/>
+  <circle cx="90" cy="90" r="15" fill="#fff0d4" stroke="#f0a06f" stroke-width="3"/>
+  <circle cx="90" cy="86" r="4" fill="#17394c"/>
+  <path d="M83 97c1-5 3-7 7-7s6 2 7 7" fill="none" stroke="#17394c" stroke-width="2.5" stroke-linecap="round"/>
+  <g fill="#f0a06f"><circle cx="90" cy="12" r="4"/><circle cx="166" cy="90" r="4"/><circle cx="90" cy="168" r="4"/><circle cx="14" cy="90" r="4"/><circle cx="36" cy="36" r="4"/><circle cx="144" cy="144" r="4"/></g>
+</svg>

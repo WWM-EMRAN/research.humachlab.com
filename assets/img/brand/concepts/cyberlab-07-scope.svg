@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t d">
+  <title id="t">Cyberlab biomedical signal scope</title><desc id="d">A biomedical scope reads a heartbeat waveform and a small sleep-health moon signal.</desc>
+  <circle cx="64" cy="64" r="58" fill="#0a1026" stroke="#283968" stroke-width="3"/>
+  <rect x="25" y="31" width="78" height="61" rx="8" fill="#111a3a" stroke="#39e7ff" stroke-width="4"/>
+  <path d="M34 65h12l6-10 7 20 8-29 8 19 6-8h13" fill="none" stroke="#ff4fb6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M48 105h32m-20-13v13m12-13v13" stroke="#39e7ff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M89 42a8 8 0 1 0 11 10 7 7 0 0 1-11-10z" fill="#ffb35c"/>
+  <circle cx="93" cy="40" r="2" fill="#a9f7ff"/>
+</svg>

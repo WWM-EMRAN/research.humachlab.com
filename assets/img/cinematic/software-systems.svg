@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" role="img" aria-labelledby="title desc">
+  <title id="title">Connected software systems</title>
+  <desc id="desc">Layered computational pathways link a central system to tools and research outputs.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#192746"/><stop offset="1" stop-color="#111426"/></linearGradient>
+    <linearGradient id="path"><stop stop-color="#6cc5ff" stop-opacity=".18"/><stop offset=".52" stop-color="#6cc5ff"/><stop offset="1" stop-color="#f5ad79"/></linearGradient>
+  </defs>
+  <rect width="960" height="720" rx="28" fill="url(#bg)"/>
+  <g fill="none" stroke="url(#path)" stroke-width="2">
+    <path d="M113 176h148l70 70h127l79-78h206l100 100"/>
+    <path d="M113 544h148l70-70h127l79 78h206l100-100"/>
+    <path d="M184 112v496M331 246v228M458 246v228M537 168v384M743 168v384"/>
+    <path d="M261 360h438M307 288h346M307 432h346" stroke-opacity=".6"/>
+  </g>
+  <g fill="#13213a" stroke="#6cc5ff" stroke-width="2">
+    <rect x="113" y="148" width="142" height="56" rx="8"/><rect x="113" y="516" width="142" height="56" rx="8"/>
+    <rect x="369" y="315" width="222" height="90" rx="12"/><rect x="699" y="148" width="142" height="56" rx="8"/>
+    <rect x="699" y="516" width="142" height="56" rx="8"/>
+  </g>
+  <g fill="#e7f5ff" opacity=".9">
+    <circle cx="145" cy="176" r="5"/><circle cx="166" cy="176" r="5"/><circle cx="187" cy="176" r="5"/>
+    <circle cx="145" cy="544" r="5"/><circle cx="166" cy="544" r="5"/><circle cx="187" cy="544" r="5"/>
+    <circle cx="731" cy="176" r="5"/><circle cx="752" cy="176" r="5"/><circle cx="773" cy="176" r="5"/>
+    <circle cx="731" cy="544" r="5"/><circle cx="752" cy="544" r="5"/><circle cx="773" cy="544" r="5"/>
+  </g>
+  <circle cx="480" cy="360" r="24" fill="#f2b17b"/><circle cx="480" cy="360" r="8" fill="#fff"/>
+  <g fill="#75caff"><circle cx="331" cy="246" r="6"/><circle cx="331" cy="474" r="6"/><circle cx="537" cy="168" r="6"/><circle cx="537" cy="552" r="6"/></g>
+  <g fill="#f0ad79"><circle cx="261" cy="360" r="5"/><circle cx="699" cy="360" r="5"/><circle cx="653" cy="288" r="4"/><circle cx="653" cy="432" r="4"/></g>
+</svg>

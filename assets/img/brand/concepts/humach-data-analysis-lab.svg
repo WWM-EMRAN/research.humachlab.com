@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH data analysis lab mark</title>
+  <desc id="desc">A research lens reveals measured data resolving into an upward analytical signal.</desc>
+  <circle cx="69" cy="67" r="49" fill="#17394c"/>
+  <circle cx="69" cy="67" r="39" fill="#fff0d4" stroke="#62c4c0" stroke-width="4"/>
+  <path d="m104 102 35 35" stroke="#17394c" stroke-width="16" stroke-linecap="round"/>
+  <path d="m104 102 35 35" stroke="#f0a06f" stroke-width="6" stroke-linecap="round"/>
+  <path d="M43 88V49m17 39V66m18 22V54m18 34V42" fill="none" stroke="#4f96c3" stroke-width="7" stroke-linecap="round"/>
+  <path d="M39 76 56 69l16 8 23-23" fill="none" stroke="#f0a06f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#f0a06f" stroke="#17394c" stroke-width="2">
+    <circle cx="39" cy="76" r="4"/><circle cx="56" cy="69" r="4"/><circle cx="72" cy="77" r="4"/><circle cx="95" cy="54" r="4"/>
+  </g>
+  <path d="M39 94h60" stroke="#17394c" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M69 10v8m-59 49h8m102 0h8" stroke="#f0a06f" stroke-width="4" stroke-linecap="round"/>
+</svg>

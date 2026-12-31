@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t d">
+  <title id="t">Cyberlab machine-learning chip</title><desc id="d">A learning chip maps measured data points around a fitted decision boundary.</desc>
+  <circle cx="64" cy="64" r="58" fill="#0a1026" stroke="#283968" stroke-width="3"/>
+  <rect x="34" y="34" width="60" height="60" rx="11" fill="#111a3a" stroke="#39e7ff" stroke-width="4"/>
+  <path d="M48 27v9m16-9v9m16-9v9M48 92v9m16-9v9m16-9v9M27 48h9m-9 16h9m-9 16h9m58-32h9m-9 16h9m-9 16h9" stroke="#ff4fb6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M46 80V48m0 32h38m-31-7 12-11 10 3 12-16" fill="none" stroke="#a9f7ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m50 75 29-30" stroke="#ff4fb6" stroke-width="2.5" stroke-linecap="round"/>
+  <g fill="#ffb35c"><circle cx="54" cy="67" r="3.5"/><circle cx="61" cy="58" r="3.5"/><circle cx="70" cy="63" r="3.5"/><circle cx="77" cy="52" r="3.5"/></g>
+</svg>
