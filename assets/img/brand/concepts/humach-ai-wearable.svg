@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH biomedical AI mark</title>
+  <desc id="desc">A neural brain connected to wearable health sensors, representing ubiquitous biomedical monitoring.</desc>
+  <path d="M70 24c-10-9-23-5-26 7-13-5-24 5-21 18-13 1-19 15-12 25-10 9-6 23 5 29-2 11 9 21 20 18 6 10 21 11 29 2 8 9 22 8 29-2 12 3 22-7 19-18 12-6 14-20 5-29 6-10 0-24-13-25 3-13-8-23-20-18-3-12-17-16-26-7z" fill="#17394c"/>
+  <path d="M70 34c-6-7-16-4-17 5-10-4-17 4-14 12-10 0-14 10-8 17-8 7-4 16 5 19-3 8 5 14 12 12 4 7 15 8 20 1 5 7 16 6 19-1 8 2 15-4 12-12 9-2 13-12 4-19 6-7 1-16-8-17 3-8-5-16-14-12-1-9-11-12-17-5z" fill="#5bbfc0" stroke="#c2f0e4" stroke-width="2"/>
+  <path d="M39 91c0-8 5-12 12-12s12 4 12 12v-6c0 8-5 12-12 12s-12-4-12-12z" fill="#f0a06f" stroke="#17394c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M78 94h11v20l12 8v22H66v-22l12-8z" fill="#fff0d4" stroke="#17394c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M66 138h35" stroke="#17394c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M78 110h11v9H78z" fill="#17394c"/>
+  <path d="M85 105h8l5-7 7 15 6-12h13" fill="none" stroke="#f0a06f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m80 55 5 9 9 1-7 6 2 9-9-5-8 5 2-9-7-6 9-1z" fill="#fff0d4" stroke="#17394c" stroke-width="2.5" stroke-linejoin="round"/>
+  <g fill="#e9fbf3" stroke="#17394c" stroke-width="2">
+    <circle cx="51" cy="51" r="4"/><circle cx="91" cy="52" r="4"/><circle cx="48" cy="67" r="4"/><circle cx="94" cy="68" r="4"/>
+  </g>
+</svg>

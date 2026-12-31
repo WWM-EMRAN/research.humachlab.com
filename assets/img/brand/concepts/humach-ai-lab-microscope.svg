@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH AI research lab microscope mark</title>
+  <desc id="desc">A microscope examines a neural-network specimen, representing experimental AI research.</desc>
+  <path d="M62 18 91 33l-9 17-29-15z" fill="#f0a06f" stroke="#17394c" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m82 47 17 10-25 42-17-10z" fill="#62c4c0" stroke="#17394c" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M70 91c-8 14-5 26 7 32l-9 12c-20-10-25-31-11-52z" fill="#17394c"/>
+  <path d="M96 53c17 10 23 27 17 44" fill="none" stroke="#17394c" stroke-width="7" stroke-linecap="round"/>
+  <path d="M108 91h18v9H91v-9h17z" fill="#f0a06f" stroke="#17394c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M48 125h63c5 0 8 4 8 8v4H42v-4c0-4 2-8 6-8z" fill="#17394c"/>
+  <path d="M48 108h38" stroke="#17394c" stroke-width="7" stroke-linecap="round"/>
+  <path d="M35 105h17m-8-8v16" stroke="#f0a06f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M100 101v12m-13-6h26" stroke="#62c4c0" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#f0a06f" stroke="#17394c" stroke-width="2">
+    <circle cx="87" cy="107" r="4"/><circle cx="100" cy="101" r="4"/><circle cx="113" cy="107" r="4"/>
+    <circle cx="100" cy="113" r="4"/>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t d">
+  <title id="t">Cyberlab neural flask</title><desc id="d">A neon laboratory flask contains connected AI nodes.</desc>
+  <circle cx="64" cy="64" r="58" fill="#0a1026" stroke="#283968" stroke-width="3"/>
+  <path d="M49 24h30v8H49zm7 8v30L35 99c-5 9 1 17 11 17h36c10 0 16-8 11-17L72 62V32" fill="none" stroke="#39e7ff" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M42 91h44l8 11c3 5 0 9-6 9H40c-6 0-9-4-6-9z" fill="#19335a"/>
+  <path d="m48 98 15-11 15 11m-15-11v16" fill="none" stroke="#ff4fb6" stroke-width="3"/>
+  <g fill="#ffb35c"><circle cx="48" cy="98" r="4"/><circle cx="63" cy="87" r="4"/><circle cx="78" cy="98" r="4"/><circle cx="63" cy="103" r="4"/></g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Neural orbit brain logo concept</title>
+  <desc id="desc">A neural brain at the center of an orbit of connected intelligence nodes.</desc>
+  <defs>
+    <linearGradient id="orbital-brain" x1="51" y1="34" x2="109" y2="108" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8ae0d0"/>
+      <stop offset="1" stop-color="#4b92c4"/>
+    </linearGradient>
+  </defs>
+  <circle cx="80" cy="78" r="59" fill="none" stroke="#17394c" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+  <ellipse cx="80" cy="79" rx="54" ry="28" transform="rotate(-36 80 79)" fill="none" stroke="#4e9eaa" stroke-width="3"/>
+  <ellipse cx="80" cy="79" rx="54" ry="28" transform="rotate(36 80 79)" fill="none" stroke="#4e9eaa" stroke-width="3"/>
+  <path d="M78 47c-4-8-14-10-20-4-5 5-5 13-1 18-9 0-14 7-12 15-8 3-10 12-6 19-6 7-4 17 3 21-2 8 4 15 12 14 3 8 12 10 18 5l6-8z"
+        fill="url(#orbital-brain)" stroke="#17394c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M82 47c4-8 14-10 20-4 5 5 5 13 1 18 9 0 14 7 12 15 8 3 10 12 6 19 6 7 4 17-3 21 2 8-4 15-12 14-3 8-12 10-18 5l-6-8z"
+        fill="url(#orbital-brain)" stroke="#17394c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M80 44v82m-24-61 15 10-5 14 14 9m24-33L89 75l5 14-14 9m-31 1 17-5 14 10m31-5-17-5-14 10"
+        fill="none" stroke="#17394c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M80 44v82m-24-61 15 10-5 14 14 9m24-33L89 75l5 14-14 9m-31 1 17-5 14 10m31-5-17-5-14 10"
+        fill="none" stroke="#e7fbf2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#f29a70" stroke="#17394c" stroke-width="3">
+    <circle cx="27" cy="46" r="7"/><circle cx="134" cy="50" r="7"/><circle cx="33" cy="115" r="7"/>
+    <circle cx="128" cy="119" r="7"/><circle cx="80" cy="20" r="7"/>
+  </g>
+  <circle cx="80" cy="86" r="7" fill="#fff0cc" stroke="#f28a68" stroke-width="3"/>
+</svg>

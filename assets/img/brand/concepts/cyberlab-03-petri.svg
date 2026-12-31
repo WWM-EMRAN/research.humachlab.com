@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t d">
+  <title id="t">Cyberlab petri network</title><desc id="d">A glowing culture dish holds an experimental neural network.</desc>
+  <circle cx="64" cy="64" r="58" fill="#0a1026" stroke="#283968" stroke-width="3"/>
+  <circle cx="64" cy="64" r="39" fill="#101b3c" stroke="#39e7ff" stroke-width="4"/>
+  <ellipse cx="64" cy="59" rx="31" ry="12" fill="none" stroke="#ff4fb6" stroke-width="3"/>
+  <path d="M35 62v12c0 10 58 10 58 0V62" fill="none" stroke="#39e7ff" stroke-width="4"/>
+  <path d="m43 62 18-12 22 16-19 10z" fill="none" stroke="#a9f7ff" stroke-width="2.5" stroke-linejoin="round"/>
+  <g fill="#ffb35c"><circle cx="43" cy="62" r="4"/><circle cx="61" cy="50" r="4"/><circle cx="83" cy="66" r="4"/><circle cx="64" cy="76" r="4"/></g>
+</svg>

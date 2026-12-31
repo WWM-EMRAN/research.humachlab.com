@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+  <title id="title">Applied research prototype</title>
+  <desc id="desc">A wearable sensor and development board sit beside a laptop showing a live data trace.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111d2d"/><stop offset="1" stop-color="#070b14"/></linearGradient><linearGradient id="screen" x2="0" y2="1"><stop stop-color="#1a2e43"/><stop offset="1" stop-color="#0d1724"/></linearGradient></defs>
+  <rect width="960" height="640" rx="24" fill="url(#bg)"/>
+  <circle cx="772" cy="125" r="170" fill="#ff8a42" opacity=".09"/>
+  <path d="M0 440h960v200H0z" fill="#101a27"/>
+  <path d="M330 169h467a12 12 0 0 1 12 12v250H318V181a12 12 0 0 1 12-12z" fill="#34485d" stroke="#7690a7" stroke-width="3"/>
+  <rect x="337" y="190" width="433" height="211" rx="5" fill="url(#screen)"/>
+  <path d="M366 351h59l15-33 23 59 21-112 24 83 20-22 20 10h212" fill="none" stroke="#6fc8ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M336 421h455l68 54H267z" fill="#51677d"/><path d="M409 437h310l28 21H383z" fill="#283d52"/>
+  <rect x="84" y="353" width="208" height="116" rx="12" fill="#1a2a3a" stroke="#59748b" stroke-width="3"/>
+  <rect x="102" y="370" width="171" height="82" rx="6" fill="#0e1b29" stroke="#344f67"/>
+  <path d="M116 411h22l11-19 17 42 16-50 18 33 14-10h41" fill="none" stroke="#ff8a42" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="128" cy="383" r="3" fill="#6fc8ff"/><circle cx="143" cy="383" r="3" fill="#6fc8ff"/><circle cx="158" cy="383" r="3" fill="#6fc8ff"/>
+  <path d="M292 407C326 410 341 434 365 447m-73-24c23 0 30-19 48-25" fill="none" stroke="#ff8a42" stroke-width="5" stroke-linecap="round"/>
+  <rect x="106" y="510" width="211" height="19" rx="8" fill="#263c52"/>
+  <rect x="141" y="473" width="104" height="41" rx="9" fill="#2d6f9c" stroke="#73cafa" stroke-width="2"/>
+  <circle cx="194" cy="494" r="12" fill="#ff8a42"/><circle cx="194" cy="494" r="5" fill="#fff0d7"/>
+  <g fill="#6fc8ff"><circle cx="350" cy="535" r="5"/><circle cx="382" cy="535" r="5"/><circle cx="414" cy="535" r="5"/><circle cx="446" cy="535" r="5"/></g>
+  <path d="M350 535h96m-96 0c0-33 33-45 58-45m-26 45c0 28 25 39 50 39" fill="none" stroke="#4d9dca" stroke-width="2" opacity=".8"/>
+  <circle cx="768" cy="510" r="5" fill="#ff8a42"/><path d="M768 510h80m-80 0c0 22-14 34-39 34" fill="none" stroke="#ff8a42" stroke-width="2" opacity=".65"/>
+</svg>

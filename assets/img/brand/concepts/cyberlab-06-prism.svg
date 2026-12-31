@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t d">
+  <title id="t">Cyberlab multimodal prism</title><desc id="d">Image, signal, text, and graph-like inputs fuse through one multimodal AI prism.</desc>
+  <circle cx="64" cy="64" r="58" fill="#0a1026" stroke="#283968" stroke-width="3"/>
+  <path d="M20 43h19m-19 19h19m-19 19h19" stroke="#39e7ff" stroke-width="3" stroke-linecap="round"/>
+  <path d="m22 43 5-4 5 4 5-6m-15 25h16m-16 19 5-5 5 5 5-7" fill="none" stroke="#a9f7ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m46 33 39 31-39 31-17-31z" fill="#111a3a" stroke="#ff4fb6" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m51 48 20 16-20 16-9-16z" fill="#39e7ff"/>
+  <path d="M85 64h21m-21 0 17-20m-17 20 17 20" fill="none" stroke="#ffb35c" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#a9f7ff"><circle cx="106" cy="44" r="4"/><circle cx="106" cy="64" r="4"/><circle cx="106" cy="84" r="4"/></g>
+</svg>

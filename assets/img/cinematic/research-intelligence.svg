@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" role="img" aria-labelledby="title desc">
+  <title id="title">Research intelligence network</title>
+  <desc id="desc">Fine blue and amber data paths converge around a luminous center.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#172848"/><stop offset="1" stop-color="#101426"/></linearGradient>
+    <radialGradient id="core"><stop stop-color="#ffd5a1"/><stop offset=".18" stop-color="#72c6ff" stop-opacity=".85"/><stop offset="1" stop-color="#4a91ff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="960" height="720" rx="28" fill="url(#bg)"/>
+  <g fill="none" stroke="#69bdff" stroke-opacity=".4">
+    <path d="M142 154 326 263 485 139 643 264 822 154M142 565l184-108 159 124 158-124 179 108M142 154l42 411m142-302v194m159-318v442m158-317v194m179-304-42 411"/>
+    <path d="M142 154 326 457 485 139 643 457 822 154M142 565l184-302 159 318 158-318 179 302" stroke="#efa875" stroke-opacity=".25"/>
+  </g>
+  <g fill="#77c9ff">
+    <circle cx="142" cy="154" r="7"/><circle cx="326" cy="263" r="8"/><circle cx="485" cy="139" r="6"/>
+    <circle cx="643" cy="264" r="8"/><circle cx="822" cy="154" r="7"/><circle cx="142" cy="565" r="7"/>
+    <circle cx="326" cy="457" r="6"/><circle cx="485" cy="581" r="8"/><circle cx="643" cy="457" r="6"/><circle cx="822" cy="565" r="7"/>
+  </g>
+  <g fill="#f1ad79"><circle cx="184" cy="565" r="4"/><circle cx="326" cy="263" r="3"/><circle cx="485" cy="457" r="5"/><circle cx="643" cy="264" r="3"/><circle cx="780" cy="565" r="4"/></g>
+  <circle cx="485" cy="360" r="118" fill="url(#core)" opacity=".75"/>
+  <circle cx="485" cy="360" r="20" fill="#fff1da"/><circle cx="485" cy="360" r="9" fill="#62bcff"/>
+  <g fill="#d9edff" opacity=".55"><circle cx="256" cy="355" r="2"/><circle cx="700" cy="352" r="2"/><circle cx="400" cy="197" r="2"/><circle cx="565" cy="530" r="2"/><circle cx="743" cy="451" r="2"/></g>
+</svg>

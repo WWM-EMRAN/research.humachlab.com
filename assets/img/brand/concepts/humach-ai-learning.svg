@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH AI education mark</title>
+  <desc id="desc">A neural brain wearing a graduation cap, representing AI tutoring and student research training.</desc>
+  <path d="M80 34c-9-8-22-6-26 6-12-5-23 5-20 18-13 1-19 15-13 25-9 9-6 23 5 29-2 11 9 21 20 18 6 11 21 12 28 2 8 10 23 9 29-2 11 3 21-7 18-18 11-6 14-20 5-29 6-10 0-24-12-25 3-13-8-23-20-18-4-12-17-15-26-5z" fill="#17394c"/>
+  <path d="M80 44c-6-7-16-4-17 5-10-4-17 4-14 12-10 0-14 10-8 17-8 7-4 16 5 19-3 8 5 14 12 12 4 7 15 8 20 1 5 7 16 6 19-1 8 2 15-4 12-12 9-2 13-12 4-19 6-7 1-16-8-17 3-8-5-16-14-12-1-9-11-12-17-5z" fill="#5bbfc0" stroke="#c1efe4" stroke-width="2"/>
+  <path d="M41 39 80 22l39 17-39 17z" fill="#f0a06f" stroke="#17394c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M56 46v17c7 9 41 9 48 0V46" fill="#fff0d4" stroke="#17394c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M119 39v29" stroke="#17394c" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="119" cy="72" r="5" fill="#fff0d4" stroke="#17394c" stroke-width="3"/>
+  <path d="m80 67 6 10 11 2-8 8 2 12-11-6-11 6 2-12-8-8 11-2z" fill="#fff0d4" stroke="#17394c" stroke-width="2.5" stroke-linejoin="round"/>
+  <g fill="#f0a06f" stroke="#17394c" stroke-width="2">
+    <circle cx="86" cy="101" r="4"/><circle cx="60" cy="105" r="4"/><circle cx="101" cy="105" r="4"/>
+  </g>
+</svg>

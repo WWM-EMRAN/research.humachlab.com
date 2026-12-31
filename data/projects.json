@@ -11,6 +11,8 @@
   "items": [
     {
       "id": "ai-health-signal-analysis",
+      "image": "assets/img/cinematic/prototype-workbench.svg",
+      "imageAlt": "A wearable sensor, development board, and laptop displaying a live data trace",
       "title": "AI-Based Health Signal Analysis",
       "status": "Active Direction",
       "statusClass": "active",
@@ -439,6 +441,8 @@
     }
   ],
   "hero": {
+    "image": "assets/img/cinematic/prototype-workbench.svg",
+    "imageAlt": "A wearable sensor, development board, and laptop displaying a live data trace",
     "eyebrow": "Projects",
     "title": "Research and development projects that turn ideas into outputs.",
     "lead": "Explore HUMACH project directions across health AI, advanced computing, research tooling, student training, and software development. Each project is designed to connect learning, implementation, publication, and collaboration.",

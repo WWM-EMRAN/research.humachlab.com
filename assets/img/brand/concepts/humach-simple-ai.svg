@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH simple AI mark</title>
+  <desc id="desc">A compact neural network with one central intelligence node connected to four surrounding nodes.</desc>
+  <circle cx="64" cy="64" r="55" fill="#17394c"/>
+  <g fill="none" stroke="#62c4c0" stroke-width="5" stroke-linecap="round">
+    <path d="M64 64 33 39m31 25 31-25M64 64 33 89m31-25 31 25"/>
+  </g>
+  <g fill="#fff0d4">
+    <circle cx="33" cy="39" r="8"/><circle cx="95" cy="39" r="8"/>
+    <circle cx="33" cy="89" r="8"/><circle cx="95" cy="89" r="8"/>
+  </g>
+  <circle cx="64" cy="64" r="15" fill="#f0a06f" stroke="#fff0d4" stroke-width="4"/>
+</svg>

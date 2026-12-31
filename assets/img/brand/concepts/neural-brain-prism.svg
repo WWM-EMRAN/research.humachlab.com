@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Neural prism brain logo concept</title>
+  <desc id="desc">A crystalline neural brain with facets converging into a bright intelligence core.</desc>
+  <path d="m80 20 31 13 22 25 3 34-18 31-38 18-38-18-18-31 3-34 22-25z" fill="#17394c"/>
+  <path d="m80 30 24 10 18 21 2 28-14 24-30 14-30-14-14-24 2-28 18-21z" fill="#62c7c3"/>
+  <path d="m80 30 24 10 18 21-27 6-15-14zm-44 31 27 6-6 24-19 22-14-24zm88 0-27 6 6 24 19 22 14-24zM80 53l15 14-15 24-15-24zm-23 52 23-14 23 14-23 22z" fill="#438bbc" stroke="#c6f1e4" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M80 30v99M36 61l27 6m61-6-27 6M36 113l21-8m67 8-21-8M57 40l8 27m38-27-8 27" stroke="#17394c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M80 30v23m-17 14 17 24 15-24m-39 41 24-14 23 14m-44-41-23-6m61 6 23-6" fill="none" stroke="#fff2d6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#f39a70" stroke="#17394c" stroke-width="2.5">
+    <circle cx="80" cy="30" r="5"/><circle cx="63" cy="67" r="5"/><circle cx="97" cy="67" r="5"/>
+    <circle cx="80" cy="91" r="7"/><circle cx="57" cy="105" r="5"/><circle cx="103" cy="105" r="5"/>
+    <circle cx="36" cy="61" r="4"/><circle cx="124" cy="61" r="4"/>
+  </g>
+  <circle cx="80" cy="91" r="3" fill="#fff2d6"/>
+</svg>

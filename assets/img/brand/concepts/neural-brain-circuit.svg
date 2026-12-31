@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Neural circuit brain logo concept</title>
+  <desc id="desc">A compact brain silhouette formed by connected neural pathways and nodes.</desc>
+  <defs>
+    <linearGradient id="brain" x1="37" y1="30" x2="123" y2="132" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#75d5cc"/>
+      <stop offset="1" stop-color="#4c8dc8"/>
+    </linearGradient>
+  </defs>
+  <path d="M79 31c-5-8-15-11-23-7-8 3-12 11-11 19-10 1-17 10-16 20-9 6-12 19-6 28-4 10 1 22 11 26 0 10 9 18 19 17 5 8 16 10 24 5l2-8V37z"
+        fill="#17394c"/>
+  <path d="M81 31c5-8 15-11 23-7 8 3 12 11 11 19 10 1 17 10 16 20 9 6 12 19 6 28 4 10-1 22-11 26 0 10-9 18-19 17-5 8-16 10-24 5l-2-8V37z"
+        fill="#17394c"/>
+  <path d="M77 39c-4-8-14-10-20-4-5 5-5 13-1 18-9 0-14 7-12 15-8 3-10 12-6 19-6 7-4 17 3 21-2 8 4 15 12 14 3 8 12 10 18 5l6-8z"
+        fill="url(#brain)" stroke="#b9ede2" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M83 39c4-8 14-10 20-4 5 5 5 13 1 18 9 0 14 7 12 15 8 3 10 12 6 19 6 7 4 17-3 21 2 8-4 15-12 14-3 8-12 10-18 5l-6-8z"
+        fill="url(#brain)" stroke="#b9ede2" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M80 35v89M48 53l18 11-2 17 16 9m32-37L94 64l2 17-16 9M43 91l20-2 17-12m37 14-20-2-17-12M55 116l14-15 11 7m25 8-14-15-11 7"
+        fill="none" stroke="#17394c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M48 53l18 11-2 17 16 9m32-37L94 64l2 17-16 9M43 91l20-2 17-12m37 14-20-2-17-12M55 116l14-15 11 7m25 8-14-15-11 7"
+        fill="none" stroke="#fff4dc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#f5a16f" stroke="#17394c" stroke-width="2.5">
+    <circle cx="48" cy="53" r="5"/><circle cx="66" cy="64" r="5"/><circle cx="64" cy="81" r="5"/>
+    <circle cx="43" cy="91" r="5"/><circle cx="63" cy="89" r="5"/><circle cx="69" cy="101" r="5"/>
+    <circle cx="55" cy="116" r="5"/><circle cx="112" cy="53" r="5"/><circle cx="94" cy="64" r="5"/>
+    <circle cx="96" cy="81" r="5"/><circle cx="117" cy="91" r="5"/><circle cx="97" cy="89" r="5"/>
+    <circle cx="91" cy="101" r="5"/><circle cx="105" cy="116" r="5"/>
+  </g>
+  <circle cx="80" cy="92" r="8" fill="#fff4dc" stroke="#f28a68" stroke-width="4"/>
+</svg>

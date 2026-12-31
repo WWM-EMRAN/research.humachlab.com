@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH research loom emblem</title>
+  <desc id="desc">Six strands of research weave into a shared pattern of human-centered intelligence.</desc>
+  <circle cx="90" cy="90" r="75" fill="#17394c"/>
+  <path d="M40 36c20 23 28 48 50 54 22-6 30-31 50-54M29 72c27 4 44 9 61 18 17-9 34-14 61-18M29 108c27-4 44-9 61-18 17 9 34 14 61 18M40 144c20-23 28-48 50-54 22 6 30 31 50 54" fill="none" stroke="#62c4c0" stroke-width="5" stroke-linecap="round"/>
+  <path d="M54 25c6 27 17 48 36 65 19-17 30-38 36-65M54 155c6-27 17-48 36-65 19 17 30 38 36 65" fill="none" stroke="#f0a06f" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="90" cy="90" r="24" fill="#fff0d4" stroke="#f0a06f" stroke-width="4"/>
+  <circle cx="90" cy="84" r="6" fill="#17394c"/>
+  <path d="M78 103c2-8 6-12 12-12s10 4 12 12" fill="none" stroke="#17394c" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#fff0d4" stroke="#17394c" stroke-width="2"><circle cx="40" cy="36" r="5"/><circle cx="140" cy="36" r="5"/><circle cx="29" cy="72" r="5"/><circle cx="151" cy="72" r="5"/><circle cx="29" cy="108" r="5"/><circle cx="151" cy="108" r="5"/></g>
+</svg>

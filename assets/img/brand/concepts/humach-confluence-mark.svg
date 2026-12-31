@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH Confluence mark</title>
+  <desc id="desc">A warm organic contour and a precise digital path meet through a research signal.</desc>
+  <defs>
+    <linearGradient id="human" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f0ae78"/>
+      <stop offset="1" stop-color="#df6f5c"/>
+    </linearGradient>
+    <linearGradient id="system" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#77d4c4"/>
+      <stop offset="1" stop-color="#6aaef0"/>
+    </linearGradient>
+  </defs>
+  <path d="M48 17C29 17 15 31 15 49c0 17 12 30 29 33" fill="none" stroke="url(#human)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M72 17h15v15h15v13h-9v17h9v24H74" fill="none" stroke="url(#system)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M19 53h20l7-12 10 27 9-18h21" fill="none" stroke="#f5f2e9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="64" cy="50" r="7" fill="#f3bd70"/>
+  <circle cx="64" cy="50" r="2.5" fill="#17283a"/>
+  <path d="M32 91h56" fill="none" stroke="#90aab4" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+</svg>

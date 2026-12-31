@@ -37,6 +37,8 @@
   "items": [
     {
       "id": "research-lead",
+      "image": "assets/img/emran.jpg",
+      "imageAlt": "Portrait of Emran Ali, HUMACH Research lead",
       "name": "Emran Ali",
       "role": "Founder / Research Lead",
       "group": "Leadership",
@@ -91,6 +93,7 @@
     },
     {
       "id": "research-collaborators",
+      "imageAlt": "Portrait of Researchers & Collaborators",
       "name": "Researchers & Collaborators",
       "role": "Research Contributors",
       "group": "Research",
@@ -244,6 +247,8 @@
     }
   ],
   "hero": {
+    "image": "assets/img/cinematic/research-people.svg",
+    "imageAlt": "Students and researchers collaborating around a data visualization",
     "eyebrow": "Team",
     "title": "People, contributors, and collaborators behind HUMACH Research.",
     "lead": "HUMACH is designed as a growing research and development community where leadership, researchers, developers, interns, students, collaborators, and alumni contribute through clear roles and visible outputs.",

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH layered research emblem</title>
+  <desc id="desc">Six converging research layers build an integrated human-centered intelligent system.</desc>
+  <path d="m90 17 63 36-63 36-63-36z" fill="#62c4c0" stroke="#17394c" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m27 70 63 36 63-36v16l-63 36-63-36z" fill="#4f96c3" stroke="#17394c" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m27 103 63 36 63-36v16l-63 36-63-36z" fill="#17394c" stroke="#17394c" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="90" cy="54" r="15" fill="#fff0d4" stroke="#f0a06f" stroke-width="3"/>
+  <circle cx="90" cy="50" r="4" fill="#17394c"/>
+  <path d="M83 60c1-5 3-7 7-7s6 2 7 7" fill="none" stroke="#17394c" stroke-width="2.5" stroke-linecap="round"/>
+  <g fill="#f0a06f"><circle cx="27" cy="53" r="5"/><circle cx="153" cy="53" r="5"/><circle cx="27" cy="86" r="5"/><circle cx="153" cy="86" r="5"/><circle cx="27" cy="119" r="5"/><circle cx="153" cy="119" r="5"/></g>
+</svg>

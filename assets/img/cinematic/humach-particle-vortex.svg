@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH particle vortex</title>
+  <desc id="desc">An electric-blue stream of research signals spirals through a warm orange cloud in deep space.</desc>
+  <defs>
+    <radialGradient id="space" cx="58%" cy="48%" r="78%">
+      <stop stop-color="#1a2437"/>
+      <stop offset=".54" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#050810"/>
+    </radialGradient>
+    <radialGradient id="ember">
+      <stop stop-color="#ff8a42" stop-opacity=".92"/>
+      <stop offset=".2" stop-color="#ff6d32" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#f24c29" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blue-haze">
+      <stop stop-color="#54c4ff" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#2588ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stream" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#2c8dff" stop-opacity=".1"/>
+      <stop offset=".38" stop-color="#4ac6ff"/>
+      <stop offset=".72" stop-color="#b2f1ff"/>
+      <stop offset="1" stop-color="#58baff" stop-opacity=".16"/>
+    </linearGradient>
+    <filter id="soft-glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <filter id="pin-glow" x="-250%" y="-250%" width="600%" height="600%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <style>
+      .flow { fill: none; stroke-dasharray: 2 18; stroke-linecap: round; animation: particle-drift 24s linear infinite; }
+      .flow.secondary { animation-duration: 31s; animation-direction: reverse; }
+      .dust { animation: mote-rise 8s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+      .dust:nth-of-type(3n) { animation-delay: -3s; animation-duration: 11s; }
+      .dust:nth-of-type(4n) { animation-delay: -6s; animation-duration: 13s; }
+      .core { animation: core-breathe 5s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+      @keyframes particle-drift { to { stroke-dashoffset: -400; } }
+      @keyframes mote-rise { from { opacity: .22; transform: translate3d(0, 5px, 0) scale(.8); } to { opacity: .95; transform: translate3d(0, -7px, 0) scale(1.15); } }
+      @keyframes core-breathe { from { opacity: .68; transform: scale(.94); } to { opacity: 1; transform: scale(1.08); } }
+      @media (prefers-reduced-motion: reduce) {
+        .flow, .dust, .core { animation: none !important; }
+        .dust { opacity: .7; }
+      }
+    </style>
+  </defs>
+  <rect width="1200" height="900" fill="url(#space)"/>
+  <ellipse cx="800" cy="420" rx="460" ry="360" fill="url(#blue-haze)"/>
+  <ellipse cx="730" cy="432" rx="365" ry="320" fill="url(#ember)"/>
+  <g fill="#d8eaff">
+    <circle class="dust" cx="81" cy="139" r="1.5"/><circle class="dust" cx="157" cy="742" r="1.2"/>
+    <circle class="dust" cx="237" cy="280" r="1.4"/><circle class="dust" cx="306" cy="85" r="1.1"/>
+    <circle class="dust" cx="371" cy="821" r="1.4"/><circle class="dust" cx="463" cy="158" r="1.1"/>
+    <circle class="dust" cx="536" cy="743" r="1.8"/><circle class="dust" cx="611" cy="95" r="1.2"/>
+    <circle class="dust" cx="711" cy="791" r="1.3"/><circle class="dust" cx="856" cy="102" r="1.6"/>
+    <circle class="dust" cx="972" cy="746" r="1.1"/><circle class="dust" cx="1090" cy="208" r="1.5"/>
+    <circle class="dust" cx="1132" cy="614" r="1.2"/><circle class="dust" cx="1024" cy="457" r="1.3"/>
+    <circle class="dust" cx="895" cy="836" r="1.2"/><circle class="dust" cx="198" cy="509" r="1.1"/>
+    <circle class="dust" cx="420" cy="417" r="1.5"/><circle class="dust" cx="757" cy="261" r="1.2"/>
+    <circle class="dust" cx="107" cy="393" r="1.3"/><circle class="dust" cx="1144" cy="83" r="1.1"/>
+    <circle class="dust" cx="635" cy="588" r="1.1"/><circle class="dust" cx="1008" cy="312" r="1.7"/>
+    <circle class="dust" cx="309" cy="638" r="1.2"/><circle class="dust" cx="795" cy="677" r="1.4"/>
+    <circle class="dust" cx="552" cy="325" r="1.1"/><circle class="dust" cx="933" cy="184" r="1.3"/>
+    <circle class="dust" cx="1093" cy="826" r="1.5"/><circle class="dust" cx="51" cy="592" r="1.1"/>
+  </g>
+  <g fill="none" stroke="#ff8a42" opacity=".28">
+    <path d="M684 111c208 9 382 161 377 342-5 163-162 284-331 249-131-27-186-164-120-269 56-91 188-93 235-18"/>
+    <path d="M742 163c147-5 270 105 268 238-2 122-120 213-244 189-96-19-138-117-91-194 40-64 133-66 166-12"/>
+  </g>
+  <path class="flow" d="M150 713C350 760 406 600 503 481c71-88 173-143 267-101 91 41 105 153 41 214-60 57-161 25-155-49 4-49 62-73 96-43 25 22 15 61-12 70" stroke="url(#stream)" stroke-width="4" opacity=".8"/>
+  <path class="flow secondary" d="M103 618C309 695 414 503 530 392c115-110 266-145 351-55 79 84 47 228-60 276-97 43-207-19-189-108 12-61 86-88 129-50 31 28 20 76-17 89" stroke="#45baff" stroke-width="2.5" opacity=".65"/>
+  <path d="M115 654C329 737 417 540 526 432c103-102 236-136 314-67 70 62 61 180-15 231-69 47-157 12-154-55 2-37 44-61 74-43" fill="none" stroke="url(#stream)" stroke-width="3.5" stroke-linecap="round" opacity=".95"/>
+  <path d="M166 740C359 781 431 626 526 514c81-96 182-146 263-106 67 33 81 114 39 165-39 47-115 35-123-12" fill="none" stroke="#55c9ff" stroke-width="2" stroke-linecap="round" opacity=".88"/>
+  <path d="M150 713C350 760 406 600 503 481c71-88 173-143 267-101 91 41 105 153 41 214-60 57-161 25-155-49 4-49 62-73 96-43 25 22 15 61-12 70" fill="none" stroke="#79dcff" stroke-width="32" opacity=".2" filter="url(#soft-glow)"/>
+  <g class="core">
+    <circle cx="656" cy="527" r="24" fill="#ff8a42" opacity=".72" filter="url(#pin-glow)"/>
+    <circle cx="656" cy="527" r="5" fill="#fff4dc"/>
+  </g>
+  <g fill="#7cddff">
+    <circle cx="284" cy="726" r="3"/><circle cx="426" cy="575" r="3.5"/><circle cx="527" cy="451" r="3"/>
+    <circle cx="780" cy="390" r="3.5"/><circle cx="852" cy="582" r="3"/><circle cx="704" cy="551" r="2.5"/>
+    <circle cx="382" cy="622" r="2"/><circle cx="911" cy="460" r="2.5"/>
+  </g>
+</svg>

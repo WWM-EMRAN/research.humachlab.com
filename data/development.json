@@ -11,6 +11,8 @@
   "items": [
     {
       "id": "research-dashboards",
+      "image": "assets/img/cinematic/software-lab.svg",
+      "imageAlt": "Research software engineer working with code and analytics dashboards",
       "title": "Research Dashboard Platforms",
       "icon": "bi bi-window-sidebar",
       "category": "Research Software",
@@ -227,6 +229,8 @@
     }
   ],
   "hero": {
+    "image": "assets/img/cinematic/software-lab.svg",
+    "imageAlt": "Research software engineer working with code and analytics dashboards",
     "eyebrow": "Development",
     "title": "Build practical software systems from research ideas.",
     "lead": "HUMACH Development connects research questions with dashboards, AI prototypes, data pipelines, open tools, health technology applications, and student training platforms.",
