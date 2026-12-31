@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+  <title id="title">Scholarly research and publication</title>
+  <desc id="desc">A research paper, plotted notebook, and laptop form a scholarly work desk.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#172337"/><stop offset="1" stop-color="#080d17"/></linearGradient><linearGradient id="paper" x2="1" y2="1"><stop stop-color="#f4f1e8"/><stop offset="1" stop-color="#cbd4dc"/></linearGradient></defs>
+  <rect width="960" height="640" rx="24" fill="url(#bg)"/>
+  <circle cx="840" cy="115" r="145" fill="#ff8a42" opacity=".1"/>
+  <path d="M0 453h960v187H0z" fill="#101827"/>
+  <path d="M568 143h283a14 14 0 0 1 14 14v190H554V157a14 14 0 0 1 14-14z" fill="#34465a" stroke="#667f95" stroke-width="3"/>
+  <rect x="575" y="161" width="269" height="159" rx="5" fill="#0d1928"/>
+  <rect x="595" y="181" width="120" height="8" rx="4" fill="#9cb0c5" opacity=".68"/>
+  <rect x="595" y="199" width="221" height="1" fill="#53677c"/>
+  <g stroke="#587088" stroke-width="2"><path d="M595 218h90m-90 13h121m-121 13h77m-77 13h135"/></g>
+  <rect x="703" y="215" width="114" height="82" rx="4" fill="#14283a"/>
+  <path d="M714 278l24-20 18 9 16-29 18 23 18-16" fill="none" stroke="#6fc8ff" stroke-width="3"/>
+  <path d="M549 347h311l38 32H512z" fill="#465b70"/>
+  <g transform="rotate(-7 337 337)">
+    <rect x="192" y="132" width="305" height="374" rx="7" fill="url(#paper)" stroke="#9babb8" stroke-width="3"/>
+    <rect x="222" y="168" width="204" height="12" rx="5" fill="#243b54"/>
+    <rect x="222" y="194" width="154" height="6" rx="3" fill="#76899a"/>
+    <g stroke="#8b9ba9" stroke-width="4" stroke-linecap="round" opacity=".65"><path d="M222 220h241m-241 14h226m-226 14h236m-236 14h183"/></g>
+    <rect x="222" y="285" width="239" height="108" rx="4" fill="#dce4e8"/>
+    <path d="M238 370l30-35 27 12 31-39 27 24 28-13 28 33 34-19" fill="none" stroke="#397ba9" stroke-width="4"/>
+    <path d="M238 378h206" stroke="#748ba0" stroke-width="2"/>
+    <g stroke="#8294a2" stroke-width="4" stroke-linecap="round"><path d="M222 417h228m-228 14h210m-210 14h233m-233 14h166"/></g>
+  </g>
+  <g transform="rotate(8 593 469)">
+    <rect x="465" y="402" width="294" height="173" rx="9" fill="#e2e6e3" stroke="#8898a7" stroke-width="3"/>
+    <path d="M486 432h131m-131 13h197" stroke="#2d475e" stroke-width="6" stroke-linecap="round"/>
+    <path d="M491 535l34-42 32 19 33-50 34 31 30-16 38 39" fill="none" stroke="#ef833e" stroke-width="4"/>
+    <path d="M492 544h211" stroke="#8898a7" stroke-width="2"/>
+    <g fill="#4386b2"><circle cx="512" cy="465" r="4"/><circle cx="531" cy="465" r="4"/><circle cx="550" cy="465" r="4"/></g>
+  </g>
+  <circle cx="128" cy="524" r="6" fill="#6fc8ff"/>
+</svg>

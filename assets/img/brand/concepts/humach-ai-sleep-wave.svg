@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH sleep-health AI mark</title>
+  <desc id="desc">A neural brain enclosing sleep-health signals and a crescent moon, representing sleep analysis and health monitoring.</desc>
+  <path d="M80 25c-9-9-23-6-27 6-13-5-25 5-22 19-14 0-20 15-13 26-10 10-6 25 5 31-2 12 9 23 21 19 6 12 22 13 30 2 8 11 24 10 30-2 12 4 23-7 20-19 12-6 15-21 5-31 7-11 1-26-13-26 3-14-9-24-22-19-4-12-17-15-27-6z" fill="#17394c"/>
+  <path d="M80 35c-7-8-18-5-19 5-10-4-18 4-15 13-11 0-16 10-9 18-9 7-5 18 5 20-3 8 5 15 13 13 4 8 16 9 21 1 5 8 17 7 21-1 8 2 16-4 13-13 10-2 14-13 5-20 6-8 1-18-9-18 3-9-4-17-15-13-1-10-12-13-18-5z" fill="#3b78ad" stroke="#b5e9e4" stroke-width="2"/>
+  <path d="M95 40a19 19 0 1 0 5 32 16 16 0 0 1-5-32z" fill="#fff0d4" stroke="#17394c" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M38 84h18l5-10 9 23 8-34 10 28 6-12 5 5h10" fill="none" stroke="#78e1d2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M39 102h51l-7 6 7 6H39z" fill="#f0a06f" stroke="#17394c" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M84 84h28l-6 5 6 5H84z" fill="#fff0d4" stroke="#17394c" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="80" cy="84" r="7" fill="#f0a06f" stroke="#17394c" stroke-width="3"/>
+  <g fill="#f4a377" stroke="#17394c" stroke-width="2">
+    <circle cx="60" cy="62" r="3.5"/><circle cx="99" cy="83" r="3.5"/>
+  </g>
+</svg>

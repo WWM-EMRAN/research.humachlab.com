@@ -6,7 +6,7 @@
     var saved = window.localStorage.getItem("humach-theme");
     if (saved === "dark" || saved === "light") theme = saved;
   } catch (error) {
-    // Storage can be unavailable in private browsing; the light theme remains usable.
+    // Storage can be unavailable in private browsing; the default theme remains usable.
   }
   document.documentElement.setAttribute("data-theme", theme);
 

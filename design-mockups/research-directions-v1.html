@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>HUMACH Research — visual directions</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: #080d19;
+      color: #f4f6fa;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-width: 320px; background: radial-gradient(ellipse at 50% -30%, #1b2b49 0, #080d19 64%); }
+    .board { width: min(1380px, calc(100% - 36px)); margin: 0 auto; padding: 38px 0 56px; }
+    .board-head { display: flex; align-items: end; justify-content: space-between; gap: 2rem; padding: 0 2px 22px; }
+    .board-head h1 { margin: 0; font: 500 clamp(1.65rem, 3vw, 2.5rem)/1.05 Georgia, serif; letter-spacing: -.045em; }
+    .board-head p { max-width: 42ch; margin: .6rem 0 0; color: #aeb9ca; font-size: .88rem; line-height: 1.5; }
+    .board-kicker { margin: 0 0 .55rem; color: #70dfed; font-size: .68rem; letter-spacing: .13em; text-transform: uppercase; }
+    .board-note { max-width: 22ch; padding: .7rem .9rem; border: 1px solid #31415a; border-radius: 12px; color: #c5cfdb; font-size: .72rem; line-height: 1.4; }
+    .directions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start; }
+    .direction { min-width: 0; overflow: hidden; border: 1px solid #26344c; border-radius: 16px; background: #101725; box-shadow: 0 16px 46px #0004; transition: border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease; }
+    .direction:hover { transform: translateY(-3px); }
+    .direction.selected { border-color: #56ddec; box-shadow: 0 0 0 2px #56ddec33, 0 18px 50px #0006; }
+    .direction-label { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 11px 13px; color: #b7c2d2; font-size: .69rem; }
+    .direction-label strong { color: #f2f4f7; font-size: .75rem; font-weight: 650; }
+    .direction-label span { color: #93a0b4; }
+    .preview { position: relative; min-height: 508px; overflow: hidden; isolation: isolate; }
+    .preview nav { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 8px; height: 46px; padding: 0 14px; font-size: 8px; }
+    .brand { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; font-size: 10px; font-weight: 700; }
+    .brand img { width: 19px; height: 19px; }
+    .navlinks { display: flex; gap: 10px; color: currentColor; opacity: .7; white-space: nowrap; }
+    .preview a { color: inherit; text-decoration: none; }
+    .hero { position: relative; padding: 28px 16px 24px; }
+    .hero h2 { position: relative; z-index: 1; max-width: 14ch; margin: 8px 0 10px; font: 500 clamp(1.35rem, 2.8vw, 2.15rem)/.98 Georgia, serif; letter-spacing: -.04em; }
+    .hero p { position: relative; z-index: 1; max-width: 40ch; margin: 0; font-size: 9px; line-height: 1.55; }
+    .eyebrow { position: relative; z-index: 1; font-size: 7px; letter-spacing: .11em; text-transform: uppercase; }
+    .action { display: inline-flex; align-items: center; min-height: 27px; padding: 0 10px; margin-top: 14px; border: 1px solid currentColor; border-radius: 999px; font-size: 8px; font-weight: 650; }
+    .section { padding: 16px; }
+    .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+    .section-head h3 { margin: 0; font-size: 10px; font-weight: 650; }
+    .section-head span { font-size: 7px; opacity: .62; }
+    .areas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+    .area { min-height: 56px; padding: 9px; border: 1px solid currentColor; border-color: color-mix(in srgb, currentColor 18%, transparent); border-radius: 7px; }
+    .area b { display: block; margin-bottom: 5px; font-size: 8px; font-weight: 650; }
+    .area small { font-size: 7px; opacity: .68; }
+    .paper-list { border-top: 1px solid currentColor; border-color: color-mix(in srgb, currentColor 20%, transparent); }
+    .paper { display: grid; grid-template-columns: 18px minmax(0, 1fr) auto; gap: 7px; padding: 9px 0; border-bottom: 1px solid color-mix(in srgb, currentColor 15%, transparent); align-items: start; }
+    .paper-num, .paper-meta { font-size: 6px; opacity: .62; }
+    .paper h4 { margin: 0; font: 500 9px/1.25 Georgia, serif; }
+    .paper p { margin: 4px 0 0; font-size: 6px; opacity: .66; line-height: 1.35; }
+    .pick { display: block; width: calc(100% - 26px); min-height: 32px; margin: 12px 13px 14px; border: 1px solid #40516b; border-radius: 999px; color: #dbe5f2; background: transparent; font: inherit; font-size: 8px; cursor: pointer; }
+    .pick:hover, .pick:focus-visible { outline: 2px solid #7ce8f2; outline-offset: 2px; }
+    .recommended { color: #80e7ed; border-color: #4095a6; }
+
+    /* A — restrained journal: the publication list is the visual anchor. */
+    .journal { color: #202720; background: #f1f0e9; }
+    .journal nav { border-bottom: 1px solid #d8d4c7; }
+    .journal .eyebrow { color: #4e6d5b; }
+    .journal .hero { padding-top: 34px; }
+    .journal .hero p { color: #58615b; }
+    .journal .action { color: #f3f3ed; background: #355c4b; border-color: #355c4b; }
+    .journal .areas { display: none; }
+    .journal .section-head h3 { font: 500 13px Georgia, serif; }
+    .journal .paper-list { margin-top: 17px; }
+    .journal .paper-num { color: #4e6d5b; }
+    .journal .paper-meta { white-space: nowrap; }
+    .journal .field-visual { position: absolute; right: 14px; top: 52px; width: 40%; height: 132px; opacity: .95; }
+    .journal .hero h2 { max-width: 12ch; }
+    .journal .hero-copy { position: relative; z-index: 1; max-width: 65%; }
+
+    /* B — geometric lab: a precise, bright system diagram leads the story. */
+    .geometric { color: #f1f4f8; background: #101b2b; }
+    .geometric nav { border-bottom: 1px solid #2a3d51; }
+    .geometric .hero { min-height: 230px; padding-top: 35px; background-image: radial-gradient(#8edee722 1px, transparent 1px); background-size: 13px 13px; }
+    .geometric .eyebrow { color: #8ae7eb; }
+    .geometric .hero p { color: #b2bfce; max-width: 32ch; }
+    .geometric .action { color: #10202d; background: #8ce4e5; border-color: #8ce4e5; }
+    .geometric .geo-visual { position: absolute; right: 12px; bottom: 4px; width: 44%; height: 125px; }
+    .geometric .areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .geometric .area { border-color: #31475e; background: #14243a; }
+    .geometric .area:nth-child(2) { border-color: #5cdce7; background: #143240; }
+    .geometric .paper-list { border-color: #31475e; }
+    .geometric .paper { border-color: #31475e; }
+    .geometric .paper-num { color: #75dfe6; }
+
+    /* C — fieldnotes: editorial hierarchy, set inside an instrument-like frame. */
+    .fieldnotes { color: #eff2f7; background: #090f1c; }
+    .fieldnotes nav { border-bottom: 1px solid #233754; }
+    .fieldnotes .hero { min-height: 238px; padding-top: 33px; background: linear-gradient(112deg, #0c1525 0%, #101c32 54%, #0b1020 100%); }
+    .fieldnotes .hero::after { position: absolute; z-index: 0; inset: 0 0 0 44%; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 180'%3E%3Cg fill='none' stroke='%2348c9d8' stroke-opacity='.55'%3E%3Cpath d='M12 132 60 90l42 21 46-65 80 18M8 48l42 27 44-36 44 70 81-2M25 170l62-52 43 24 64-80'/%3E%3C/g%3E%3Cg fill='%2389edf0'%3E%3Ccircle cx='60' cy='90' r='3'/%3E%3Ccircle cx='102' cy='111' r='3'/%3E%3Ccircle cx='148' cy='46' r='3'/%3E%3Ccircle cx='188' cy='64' r='3'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat; content: ""; opacity: .72; pointer-events: none; }
+    .fieldnotes .eyebrow { color: #8ce8eb; }
+    .fieldnotes .hero p { max-width: 34ch; color: #c0cada; }
+    .fieldnotes .action { color: #09121c; background: #91e5e7; border-color: #91e5e7; }
+    .fieldnotes .hero h2 { max-width: 12ch; font-size: clamp(1.6rem, 3vw, 2.4rem); }
+    .fieldnotes .section-head h3 { font: 500 13px Georgia, serif; }
+    .fieldnotes .areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .fieldnotes .area { border-color: #2d405a; background: #111b2c; }
+    .fieldnotes .area:nth-child(2) { border-color: #326e77; background: #10242b; }
+    .fieldnotes .paper-list { border-color: #2a3a50; }
+    .fieldnotes .paper { border-color: #23354a; }
+    .fieldnotes .paper-num { color: #82e5e7; }
+    .fieldnotes .section { background: linear-gradient(180deg, #0a101c, #0d1422); }
+
+    .signal { stroke-dasharray: 260; stroke-dashoffset: 260; animation: draw 1.4s cubic-bezier(.2,.7,.2,1) .12s forwards; }
+    .dot { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-in-out infinite alternate; }
+    .dot:nth-of-type(2) { animation-delay: .4s; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes pulse { to { opacity: .45; transform: scale(.72); } }
+    @media (max-width: 920px) {
+      .board-head { align-items: start; flex-direction: column; gap: 12px; }
+      .board-note { max-width: 50ch; }
+      .directions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .direction:last-child { grid-column: 1 / -1; }
+      .direction:last-child .preview { min-height: 420px; }
+      .fieldnotes .hero { min-height: 210px; }
+      .fieldnotes .hero::after { left: 51%; }
+    }
+    @media (max-width: 580px) {
+      .board { width: min(100% - 22px, 420px); padding-top: 24px; }
+      .directions { grid-template-columns: 1fr; gap: 12px; }
+      .direction:last-child { grid-column: auto; }
+      .preview { min-height: 460px; }
+      .board-note { font-size: .68rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="board">
+    <header class="board-head">
+      <div>
+        <p class="board-kicker">HUMACH Research · visual exploration</p>
+        <h1>Three ways to make the research feel alive.</h1>
+        <p>All three keep the real HUMACH identity and content. Each borrows the references’ editorial clarity or geometric confidence, then takes a different original route.</p>
+      </div>
+      <div class="board-note">Choose a direction to carry forward—or tell me which parts to combine.</div>
+    </header>
+    <section class="directions" aria-label="Design direction comparisons">
+      <article class="direction" data-direction="journal">
+        <div class="direction-label"><strong>A · The Research Journal</strong><span>Editorial / light</span></div>
+        <div class="preview journal">
+          <nav>
+            <a class="brand" href="#"><img src="../assets/img/brand/humach-learning-chip.svg" alt="">HUMACH</a>
+            <div class="navlinks"><a href="#">Research</a><a href="#">People</a></div>
+          </nav>
+          <header class="hero">
+            <svg class="field-visual" viewBox="0 0 180 130" aria-hidden="true">
+              <defs><linearGradient id="journalBand"><stop stop-color="#7db89a" stop-opacity=".85"/><stop offset="1" stop-color="#47735d" stop-opacity=".1"/></linearGradient></defs>
+              <path d="M10 95C40 20 65 112 100 42s49 30 70-18" fill="none" stroke="url(#journalBand)" stroke-width="23" opacity=".28"/>
+              <path d="M10 95C40 20 65 112 100 42s49 30 70-18" fill="none" stroke="#527461" stroke-width="1.4" stroke-dasharray="4 4"/>
+              <circle cx="98" cy="46" r="6" fill="#fff" stroke="#527461" stroke-width="2"/>
+              <circle cx="139" cy="72" r="4" fill="#d3a968"/>
+              <path d="M12 114h156M26 18v96" stroke="#d5d1c4" stroke-width="1"/>
+            </svg>
+            <div class="hero-copy">
+              <span class="eyebrow">Research · people · systems</span>
+              <h2>Ideas made useful for people.</h2>
+              <p>Research across intelligent systems, health, and the places where technology meets everyday life.</p>
+              <a class="action" href="#">Explore our work</a>
+            </div>
+          </header>
+          <section class="section">
+            <div class="section-head"><h3>Recent work</h3><span>View all research</span></div>
+            <div class="paper-list">
+              <article class="paper"><span class="paper-num">01</span><div><h4>Human-centered learning in clinical decision support</h4><p>Health technology · 2026</p></div><span class="paper-meta">PAPER</span></article>
+              <article class="paper"><span class="paper-num">02</span><div><h4>Transparent models for complex data</h4><p>Explainable AI · 2025</p></div><span class="paper-meta">STUDY</span></article>
+            </div>
+          </section>
+        </div>
+        <button class="pick" type="button">Select this direction</button>
+      </article>
+
+      <article class="direction" data-direction="geometric">
+        <div class="direction-label"><strong>B · The Signal Lab</strong><span>Geometric / technical</span></div>
+        <div class="preview geometric">
+          <nav>
+            <a class="brand" href="#"><img src="../assets/img/brand/humach-learning-chip.svg" alt="">HUMACH</a>
+            <div class="navlinks"><a href="#">Research</a><a href="#">About</a></div>
+          </nav>
+          <header class="hero">
+            <span class="eyebrow">Connected research systems</span>
+            <h2>People. Data. Discovery.</h2>
+            <p>One research group connecting machine intelligence, advanced computing, and health.</p>
+            <a class="action" href="#">Explore research</a>
+            <svg class="geo-visual" viewBox="0 0 190 130" aria-hidden="true">
+              <g fill="none" stroke="#5edce4" stroke-opacity=".56">
+                <path d="M10 100 52 65l34 20 42-55 48 23M15 24l38 29 44-25 31 38 47-6M29 119l48-38 35 22 53-62"/>
+              </g>
+              <g fill="#87e9ed"><circle class="dot" cx="52" cy="65" r="4"/><circle class="dot" cx="86" cy="85" r="3"/><circle class="dot" cx="128" cy="30" r="4"/><circle class="dot" cx="176" cy="53" r="3"/></g>
+              <rect x="63" y="39" width="62" height="48" rx="5" fill="#162c3d" stroke="#72e0e6"/>
+              <path class="signal" d="M75 75V51m0 24h38M81 69l12-12 9 4 15-16" fill="none" stroke="#c6fbff" stroke-width="2"/>
+              <circle cx="93" cy="57" r="2.7" fill="#ffb35c"/>
+            </svg>
+          </header>
+          <section class="section">
+            <div class="section-head"><h3>Research areas</h3><span>Four connected fields</span></div>
+            <div class="areas">
+              <div class="area"><b>Machine intelligence</b><small>Learning · language · vision</small></div>
+              <div class="area"><b>Health technology</b><small>Signals · care · outcomes</small></div>
+              <div class="area"><b>Advanced computing</b><small>Data · systems · scale</small></div>
+              <div class="area"><b>Human factors</b><small>Trust · access · impact</small></div>
+            </div>
+          </section>
+          <section class="section">
+            <div class="section-head"><h3>Selected publications</h3><span>Browse papers</span></div>
+            <div class="paper-list"><article class="paper"><span class="paper-num">01</span><div><h4>Learning from real-world health signals</h4><p>Applied machine learning · 2026</p></div><span class="paper-meta">2026</span></article></div>
+          </section>
+        </div>
+        <button class="pick" type="button">Select this direction</button>
+      </article>
+
+      <article class="direction selected" data-direction="fieldnotes">
+        <div class="direction-label"><strong>C · The HUMACH Atlas</strong><span class="recommended">Recommended blend</span></div>
+        <div class="preview fieldnotes">
+          <nav>
+            <a class="brand" href="#"><img src="../assets/img/brand/humach-learning-chip.svg" alt="">HUMACH Research</a>
+            <div class="navlinks"><a href="#">Research</a><a href="#">People</a></div>
+          </nav>
+          <header class="hero">
+            <span class="eyebrow">Research with human impact</span>
+            <h2>From complex questions to better systems.</h2>
+            <p>We connect intelligent computing, health, and human insight—then carry ideas into practice.</p>
+            <a class="action" href="#">Explore research</a>
+          </header>
+          <section class="section">
+            <div class="section-head"><h3>Explore the atlas</h3><span>4 focus areas</span></div>
+            <div class="areas">
+              <div class="area"><b>Human-centered AI</b><small>Trustworthy learning systems</small></div>
+              <div class="area"><b>Health &amp; wellbeing</b><small>Signals into better care</small></div>
+              <div class="area"><b>Data &amp; discovery</b><small>Patterns with purpose</small></div>
+              <div class="area"><b>Software in practice</b><small>Research made usable</small></div>
+            </div>
+          </section>
+          <section class="section">
+            <div class="section-head"><h3>Latest publications</h3><span>All publications</span></div>
+            <div class="paper-list"><article class="paper"><span class="paper-num">01</span><div><h4>Making machine learning useful in human systems</h4><p>Research group · 2026</p></div><span class="paper-meta">OPEN</span></article></div>
+          </section>
+        </div>
+        <button class="pick" type="button">Selected · choose another</button>
+      </article>
+    </section>
+  </main>
+  <script>
+    document.querySelectorAll(".direction").forEach((card) => {
+      card.querySelector(".pick").addEventListener("click", () => {
+        document.querySelectorAll(".direction").forEach((item) => {
+          const active = item === card;
+          item.classList.toggle("selected", active);
+          item.querySelector(".pick").textContent = active ? "Selected · choose another" : "Select this direction";
+        });
+      });
+    });
+  </script>
+</body>
+</html>

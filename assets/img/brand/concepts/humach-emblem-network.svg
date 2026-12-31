@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH research network emblem</title>
+  <desc id="desc">A six-node network of research fields shares one human-centered intelligence hub.</desc>
+  <path d="M90 29 142 59v62l-52 30-52-30V59z" fill="none" stroke="#17394c" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M90 29v61m52-31-52 31m52 31-52-31m-52 30 52-30M38 59l52 31m0 61V90" fill="none" stroke="#62c4c0" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="90" cy="90" r="27" fill="#fff0d4" stroke="#f0a06f" stroke-width="4"/>
+  <circle cx="90" cy="83" r="6" fill="#17394c"/>
+  <path d="M78 103c2-8 6-12 12-12s10 4 12 12" fill="none" stroke="#17394c" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#f0a06f" stroke="#17394c" stroke-width="3">
+    <circle cx="90" cy="29" r="9"/><circle cx="142" cy="59" r="9"/><circle cx="142" cy="121" r="9"/>
+    <circle cx="90" cy="151" r="9"/><circle cx="38" cy="121" r="9"/><circle cx="38" cy="59" r="9"/>
+  </g>
+</svg>

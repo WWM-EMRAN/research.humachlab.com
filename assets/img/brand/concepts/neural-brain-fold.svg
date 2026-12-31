@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Folded neural brain logo concept</title>
+  <desc id="desc">Two folded neural hemispheres meet around a human-centered intelligence spark.</desc>
+  <path d="M76 29c-8-8-20-8-27 0-6 5-8 13-5 20-10 2-16 11-14 21-9 6-11 18-5 26-4 10 2 21 12 24 3 11 15 15 25 9 5 9 14 12 23 7V38z" fill="#17394c"/>
+  <path d="M84 29c8-8 20-8 27 0 6 5 8 13 5 20 10 2 16 11 14 21 9 6 11 18 5 26 4 10-2 21-12 24-3 11-15 15-25 9-5 9-14 12-23 7V38z" fill="#17394c"/>
+  <path d="M75 39c-6-6-14-5-18 1-4 5-3 11 1 15-8 2-11 9-8 16-8 4-8 14-2 19-5 7-1 16 7 17-1 8 7 13 14 9 4 7 10 8 16 4V43z" fill="#62c8c5" stroke="#d8f5ea" stroke-width="2"/>
+  <path d="M85 39c6-6 14-5 18 1 4 5 3 11-1 15 8 2 11 9 8 16 8 4 8 14 2 19 5 7 1 16-7 17 1 8-7 13-14 9-4 7-10 8-16 4V43z" fill="#4b91c4" stroke="#d8f5ea" stroke-width="2"/>
+  <path d="M80 36v88M53 59l17 7-5 13 15 9m30-29-17 7 5 13-15 9M49 93l20-5 11 16m31-11-20-5-11 16M58 112l16-8m28 8-16-8" fill="none" stroke="#17394c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M53 59l17 7-5 13 15 9m30-29-17 7 5 13-15 9M49 93l20-5 11 16m31-11-20-5-11 16M58 112l16-8m28 8-16-8" fill="none" stroke="#fff2d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#f39a70" stroke="#17394c" stroke-width="2.5">
+    <circle cx="53" cy="59" r="5"/><circle cx="70" cy="66" r="5"/><circle cx="49" cy="93" r="5"/>
+    <circle cx="69" cy="88" r="5"/><circle cx="58" cy="112" r="5"/><circle cx="107" cy="59" r="5"/>
+    <circle cx="90" cy="66" r="5"/><circle cx="111" cy="93" r="5"/><circle cx="91" cy="88" r="5"/>
+    <circle cx="102" cy="112" r="5"/>
+  </g>
+  <path d="m80 69 4 9 10 1-8 6 3 10-9-6-9 6 3-10-8-6 10-1z" fill="#fff0c8" stroke="#f28a68" stroke-width="3" stroke-linejoin="round"/>
+</svg>

@@ -13,6 +13,8 @@
   "items": [
     {
       "id": "research-internship",
+      "image": "assets/img/cinematic/research-people.svg",
+      "imageAlt": "Students and researchers discussing a data visualization",
       "title": "Research Internship",
       "icon": "bi bi-search-heart",
       "category": "Research",
@@ -302,6 +304,8 @@
     }
   ],
   "hero": {
+    "image": "assets/img/cinematic/research-people.svg",
+    "imageAlt": "Students and researchers discussing a data visualization",
     "eyebrow": "Opportunities",
     "title": "Join HUMACH through research, development, thesis, and collaboration pathways.",
     "lead": "HUMACH welcomes motivated students, developers, early researchers, and partners who want to learn, build, publish, and contribute to human-centered machine intelligence.",

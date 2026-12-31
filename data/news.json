@@ -11,6 +11,8 @@
   "items": [
     {
       "id": "humach-contact-collaboration-page",
+      "image": "assets/img/cinematic/research-people.svg",
+      "imageAlt": "Students and researchers collaborating around a data visualization",
       "title": "Contact and collaboration gateway added for HUMACH inquiries",
       "date": "2026-06-26",
       "type": "Website Update",
@@ -251,6 +253,8 @@
     }
   ],
   "hero": {
+    "image": "assets/img/cinematic/research-seminar.svg",
+    "imageAlt": "Researcher presenting machine-learning plots at a university seminar",
     "eyebrow": "News & Updates",
     "title": "Follow HUMACH announcements, milestones, opportunities, and research activity.",
     "lead": "The news page is designed as a structured update stream for project launches, publication notices, internship calls, development releases, workshops, team activity, and collaboration updates.",

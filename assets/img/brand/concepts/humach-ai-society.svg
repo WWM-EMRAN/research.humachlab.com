@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH orbital intelligence mark</title>
+  <desc id="desc">A human-centered neural core radiates into orbital paths and shared nodes, representing ubiquitous human-centered systems.</desc>
+  <path d="M80 14c36 0 66 30 66 66s-30 66-66 66S14 116 14 80 44 14 80 14z" fill="#17394c"/>
+  <path d="M80 27c29 0 53 24 53 53 0 29-24 53-53 53S27 109 27 80c0-29 24-53 53-53z" fill="#214f64"/>
+  <path d="M80 27v106m-53-53h106M43 43l74 74M117 43 43 117" fill="none" stroke="#3f8290" stroke-width="2"/>
+  <path d="M80 38c-11 0-20 9-20 20v8c-7 6-11 15-11 25v15h62V91c0-10-4-19-11-25v-8c0-11-9-20-20-20z" fill="#62c4c0" stroke="#c1efe4" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M80 46c-7 0-12 5-12 12v11h24V58c0-7-5-12-12-12z" fill="#17394c"/>
+  <path d="M61 99c2-12 8-18 19-18s17 6 19 18" fill="none" stroke="#fff0d4" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="80" cy="67" r="7" fill="#f0a06f"/>
+  <path d="M40 80c10-12 19-18 29-20m42 20c-10-12-19-18-29-20M43 106c9-8 17-11 27-11m47 11c-9-8-17-11-27-11" fill="none" stroke="#f0a06f" stroke-width="2.5" stroke-linecap="round"/>
+  <g fill="#fff0d4" stroke="#17394c" stroke-width="3">
+    <circle cx="39" cy="80" r="6"/><circle cx="121" cy="80" r="6"/>
+    <circle cx="43" cy="106" r="6"/><circle cx="117" cy="106" r="6"/>
+  </g>
+  <circle cx="80" cy="20" r="6" fill="#f0a06f"/>
+  <circle cx="140" cy="80" r="6" fill="#f0a06f"/>
+  <circle cx="80" cy="140" r="6" fill="#f0a06f"/>
+  <circle cx="20" cy="80" r="6" fill="#f0a06f"/>
+</svg>

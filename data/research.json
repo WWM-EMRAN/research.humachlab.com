@@ -11,6 +11,8 @@
   "items": [
     {
       "id": "machine-learning-data-science",
+      "image": "assets/img/cinematic/research-health-ai.svg",
+      "imageAlt": "Biomedical researcher reviewing sleep-study signals and model plots",
       "title": "Machine Learning & Data Science",
       "icon": "bi bi-activity",
       "summary": "Predictive modelling, classification, feature engineering, explainability, and data-driven decision support.",
@@ -119,6 +121,8 @@
     }
   ],
   "hero": {
+    "image": "assets/img/cinematic/research-health-ai.svg",
+    "imageAlt": "Biomedical researcher reviewing sleep-study signals and model plots",
     "eyebrow": "Research Areas",
     "title": "Human-centered machine intelligence across computing, health, and real-world systems.",
     "lead": "HUMACH Research connects foundational computer science, applied AI, health technology, software development, and student training into one research-to-impact ecosystem.",

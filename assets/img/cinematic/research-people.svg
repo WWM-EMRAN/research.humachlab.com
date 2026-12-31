@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+  <title id="title">Research collaboration and student learning</title>
+  <desc id="desc">Students and researchers gather around a laptop and discuss a data visualization.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#172438"/><stop offset="1" stop-color="#080d17"/></linearGradient><linearGradient id="screen" x2="0" y2="1"><stop stop-color="#1a2e43"/><stop offset="1" stop-color="#0b1420"/></linearGradient></defs>
+  <rect width="960" height="640" rx="24" fill="url(#bg)"/>
+  <circle cx="788" cy="135" r="166" fill="#ff8a42" opacity=".08"/>
+  <path d="M0 484h960v156H0z" fill="#101825"/>
+  <path d="M172 495c8-100 49-152 118-152 63 0 104 54 111 152" fill="#31516c"/>
+  <path d="M230 301c0-58 26-91 68-91 43 0 70 34 70 86 0 51-30 88-71 88-39 0-67-33-67-83z" fill="#a96f50"/>
+  <path d="M225 285c-2-55 24-91 75-91 43 0 70 28 72 77-29-9-54-28-64-51-18 24-44 40-81 42z" fill="#14263a"/>
+  <path d="M202 498l25-126 73 46 68-48 29 128" fill="#3e789f"/>
+  <path d="M408 495c8-93 44-143 105-143 60 0 95 51 101 143" fill="#29465f"/>
+  <path d="M466 303c0-54 25-84 65-84 42 0 67 32 67 82 0 48-29 82-67 82-37 0-65-31-65-80z" fill="#c7855e"/>
+  <path d="M460 291c-7-52 20-91 70-94 47-3 74 29 72 78-28-5-49-23-61-45-15 23-43 39-81 42z" fill="#1b2a3a"/>
+  <path d="M438 498l23-125 71 43 76-47 18 129" fill="#264d6b"/>
+  <path d="M650 495c8-76 41-117 91-117 49 0 80 43 84 117" fill="#24405b"/>
+  <path d="M690 326c0-43 21-69 55-69 36 0 57 28 57 67 0 40-25 67-57 67-31 0-55-25-55-65z" fill="#d29772"/>
+  <path d="M686 315c-1-42 20-72 61-72 34 0 56 24 57 62-26-4-42-17-52-37-14 18-35 31-66 32z" fill="#253246"/>
+  <path d="M671 498l20-100 58 35 57-35 19 100" fill="#385d7b"/>
+  <path d="M347 430h278l26 22H325z" fill="#8b6a4e"/><path d="M384 430V300h204v130" fill="#61778a"/>
+  <rect x="399" y="312" width="174" height="105" rx="5" fill="url(#screen)"/>
+  <path d="M415 386l22-18 19 8 20-34 19 24 22-12 19 18 18-8" fill="none" stroke="#6fc8ff" stroke-width="4"/>
+  <path d="M415 399h140" stroke="#ff8a42" stroke-width="3"/>
+  <path d="M267 362c45-26 86-31 125-20m179-5c34 10 60 24 81 44" fill="none" stroke="#ff8a42" stroke-width="3" stroke-dasharray="4 8" opacity=".65"/>
+</svg>

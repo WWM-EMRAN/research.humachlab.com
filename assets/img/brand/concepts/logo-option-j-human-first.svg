@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">Logo concept J: Human First</title>
+  <desc id="desc">A person stands at the center of a protective, open-ended research frame.</desc>
+  <rect x="4" y="4" width="88" height="88" rx="22" fill="#132c3c"/>
+  <path d="M26 68a28 28 0 1 1 45 2" fill="none" stroke="#74c9c1" stroke-width="5" stroke-linecap="round"/>
+  <path d="M31 73h34" stroke="#f0e7d7" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="48" cy="35" r="9" fill="#f3b66d"/>
+  <path d="M31 67c2-12 8-18 17-18s15 6 17 18" fill="#f0e7d7"/>
+  <path d="M21 34h8m38-14 4-7m4 36h7" stroke="#fb8b68" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="21" cy="34" r="3" fill="#fb8b68"/><circle cx="71" cy="13" r="3" fill="#fb8b68"/>
+  <circle cx="78" cy="49" r="3" fill="#fb8b68"/>
+</svg>

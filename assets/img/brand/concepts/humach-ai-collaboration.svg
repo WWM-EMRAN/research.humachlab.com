@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH collaborative AI research mark</title>
+  <desc id="desc">A neural brain made from several connected people, representing collaborative interdisciplinary research.</desc>
+  <circle cx="80" cy="80" r="60" fill="none" stroke="#17394c" stroke-width="3"/>
+  <path d="M80 48c-20 0-34 13-34 31s14 32 34 32 34-14 34-32-14-31-34-31z" fill="#4c8fbe" stroke="#17394c" stroke-width="3"/>
+  <path d="M80 48c-8 0-16 9-16 24v31c0 6 7 8 16 8s16-2 16-8V75c0-15-8-27-16-27z" fill="#64c7c3" stroke="#17394c" stroke-width="2.5"/>
+  <path d="M53 67c-6 6-9 13-9 20m63-20c6 6 9 13 9 20M53 102c5 0 7-4 7-10m47 10c-5 0-7-4-7-10" fill="none" stroke="#17394c" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#fff0d4" stroke="#17394c" stroke-width="2.5">
+    <circle cx="57" cy="70" r="5"/><circle cx="103" cy="70" r="5"/><circle cx="57" cy="97" r="5"/><circle cx="103" cy="97" r="5"/>
+  </g>
+  <circle cx="34" cy="80" r="8" fill="#f0a06f" stroke="#17394c" stroke-width="3"/>
+  <circle cx="126" cy="80" r="8" fill="#f0a06f" stroke="#17394c" stroke-width="3"/>
+  <circle cx="80" cy="20" r="8" fill="#f0a06f" stroke="#17394c" stroke-width="3"/>
+  <circle cx="80" cy="140" r="8" fill="#f0a06f" stroke="#17394c" stroke-width="3"/>
+  <path d="M38 76l14-2m70 2-14-2M80 27v18m0 70v20" stroke="#f0a06f" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="80" cy="80" r="7" fill="#f0a06f" stroke="#17394c" stroke-width="3"/>
+</svg>

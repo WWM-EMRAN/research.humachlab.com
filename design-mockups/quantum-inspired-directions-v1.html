@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>HUMACH Research — Quantum-inspired mockups</title>
+  <style>
+    :root { color-scheme: dark; font: 14px/1.45 "Segoe UI", system-ui, sans-serif; color: #f4f5f7; background: #090d14; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: radial-gradient(ellipse at 50% -30%, #1e2836, #090d14 62%); }
+    .board { width: min(1420px, calc(100% - 36px)); margin: auto; padding: 32px 0 54px; }
+    .board-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin: 0 0 22px; }
+    .kicker { margin: 0 0 7px; color: #8bd8dd; font-size: 10px; font-weight: 650; letter-spacing: .11em; text-transform: uppercase; }
+    h1 { max-width: 18ch; margin: 0; font-size: clamp(24px, 3.4vw, 40px); line-height: 1.04; letter-spacing: -.055em; }
+    .intro { max-width: 50ch; margin: 9px 0 0; color: #aab3c0; font-size: 12px; }
+    .direction-hint { flex: 0 0 auto; max-width: 195px; padding: 9px 12px; border: 1px solid #38414e; color: #d0d6de; font-size: 10px; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .choice { min-width: 0; overflow: hidden; border: 1px solid #323b49; background: #151a22; transition: border-color .18s ease, transform .18s ease; }
+    .choice:hover { transform: translateY(-2px); }
+    .choice.active { border-color: #79dbe0; box-shadow: 0 0 0 2px #79dbe033; }
+    .choice-top { display: flex; justify-content: space-between; gap: 6px; align-items: center; min-height: 34px; padding: 0 11px; color: #c8d0d9; font-size: 9px; }
+    .choice-top strong { color: #fff; font-size: 10px; font-weight: 650; }
+    .choice-top span { color: #8f9aa8; font-size: 8px; }
+    .screen { min-height: 470px; overflow: hidden; color: #13171c; background: #fff; }
+    .screen-nav { display: flex; justify-content: space-between; align-items: center; gap: 7px; height: 42px; padding: 0 11px; border-bottom: 1px solid #e5e7e9; font-size: 7px; }
+    .logo { display: inline-flex; align-items: center; gap: 5px; color: #10151b; font-size: 9px; font-weight: 750; white-space: nowrap; }
+    .logo img { width: 19px; height: 19px; }
+    .links { display: flex; gap: 9px; color: #636d78; white-space: nowrap; }
+    .screen a { color: inherit; text-decoration: none; }
+    .hero { padding: 22px 12px 16px; }
+    .overline { margin: 0; color: #58636e; font-size: 6px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .hero h2 { margin: 7px 0 8px; font-size: clamp(20px, 3vw, 30px); font-weight: 650; line-height: .98; letter-spacing: -.07em; }
+    .hero p { max-width: 34ch; margin: 0; color: #606a76; font-size: 8px; line-height: 1.5; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 25px; padding: 0 9px; margin-top: 11px; color: white !important; background: #11151a; font-size: 7px; font-weight: 700; letter-spacing: .03em; }
+    .block { padding: 13px 12px; border-top: 1px solid #eceef0; }
+    .block-head { display: flex; align-items: baseline; justify-content: space-between; gap: 4px; margin-bottom: 9px; }
+    .block-head h3 { margin: 0; font-size: 9px; letter-spacing: -.02em; }
+    .block-head span { color: #7b8490; font-size: 6px; }
+    .areas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; }
+    .area { min-height: 51px; padding: 7px; border: 1px solid #e2e5e8; }
+    .area b { display: block; margin-bottom: 3px; font-size: 7px; font-weight: 650; }
+    .area small { color: #6a7480; font-size: 6px; line-height: 1.25; }
+    .areas .dark-cell { color: #fff; background: #151b22; border-color: #151b22; }
+    .areas .dark-cell small { color: #b9c1cb; }
+    .publication { display: grid; grid-template-columns: 27px 1fr; gap: 7px; align-items: start; padding: 8px 0; border-top: 1px solid #e4e7ea; }
+    .pub-no { color: #7a858f; font-size: 6px; }
+    .publication h4 { margin: 0; font-size: 8px; font-weight: 650; line-height: 1.35; }
+    .publication p { margin: 4px 0 0; color: #68737e; font-size: 6px; }
+    .tile-visual { display: block; width: 100%; height: 92px; }
+    .select { display: block; width: calc(100% - 22px); min-height: 28px; margin: 10px 11px 12px; border: 1px solid #46515e; color: #e4e9ef; background: transparent; font: inherit; font-size: 8px; cursor: pointer; }
+    .select:hover, .select:focus-visible { outline: 2px solid #79dbe0; outline-offset: 2px; }
+
+    /* Original geometry: a sparse signal map, not a copied template graphic. */
+    .split-hero { display: grid; grid-template-columns: 1.08fr .92fr; gap: 5px; align-items: center; padding: 24px 12px 20px; }
+    .split-hero h2 { max-width: 11ch; }
+    .network { width: 100%; height: 105px; }
+    .network path { stroke-dasharray: 240; stroke-dashoffset: 240; animation: trace 1.2s ease-out .2s forwards; }
+    .network circle { transform-box: fill-box; transform-origin: center; animation: pop .3s ease-out both; }
+    .network circle:nth-of-type(2) { animation-delay: .1s; }
+    .network circle:nth-of-type(3) { animation-delay: .2s; }
+    .network circle:nth-of-type(4) { animation-delay: .3s; }
+    @keyframes trace { to { stroke-dashoffset: 0; } }
+    @keyframes pop { from { opacity: 0; transform: scale(.5); } to { opacity: 1; transform: scale(1); } }
+    .stats { display: flex; gap: 8px; padding-top: 10px; border-top: 1px solid #e4e7ea; }
+    .stats div { flex: 1; }
+    .stats strong { display: block; font-size: 12px; letter-spacing: -.04em; }
+    .stats small { color: #6e7780; font-size: 6px; }
+
+    /* A · directional research index */
+    .index .split-hero { min-height: 175px; }
+    .index .network { background: linear-gradient(135deg, #f8f9fa, #fff); }
+    .index .areas { grid-template-columns: 1fr; }
+    .index .area { min-height: 31px; display: flex; justify-content: space-between; align-items: center; }
+    .index .area small { max-width: 42%; text-align: right; }
+
+    /* B · the research system, expressed as a crisp matrix */
+    .matrix .hero { min-height: 165px; padding-top: 29px; }
+    .matrix .hero h2 { max-width: 15ch; font-size: clamp(22px, 3vw, 33px); }
+    .matrix .areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .matrix .area { min-height: 61px; }
+    .matrix .area:nth-child(2) { border-color: #151b22; }
+    .matrix .area:nth-child(3) { border-color: #8bd8dd; background: #edf9fa; }
+    .matrix .publication { grid-template-columns: 1fr auto; }
+    .matrix .pub-no { display: none; }
+    .matrix .hero-mark { position: absolute; right: 18px; top: 55px; width: 76px; height: 76px; border: 1px solid #d9dee4; transform: rotate(45deg); }
+    .matrix .hero-mark::before, .matrix .hero-mark::after { position: absolute; inset: 12px; border: 1px solid #d9dee4; content: ""; }
+    .matrix .hero-mark::after { inset: 25px; border-color: #79dbe0; }
+
+    /* C · field guide with a compact topic rail and latest-work column */
+    .field .hero { padding: 22px 12px 17px; background: #f5f7f8; }
+    .field .hero h2 { max-width: 14ch; }
+    .field-body { display: grid; grid-template-columns: .85fr 1.15fr; gap: 9px; padding: 12px; }
+    .topic-rail { border-top: 1px solid #151a20; }
+    .topic { padding: 7px 2px; border-bottom: 1px solid #dfe3e7; font-size: 7px; }
+    .topic span { display: block; margin-top: 2px; color: #707a84; font-size: 6px; }
+    .field-visual { position: relative; min-height: 123px; padding: 9px; overflow: hidden; border: 1px solid #dee3e8; background: linear-gradient(145deg, #fff, #f2f5f7); }
+    .field-visual svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .field-visual b { position: relative; z-index: 1; display: block; max-width: 12ch; font-size: 8px; }
+    .field-visual small { position: relative; z-index: 1; display: block; margin-top: 5px; color: #67727d; font-size: 6px; }
+    .field .publication { grid-template-columns: 1fr; gap: 4px; }
+    .field .pub-no { color: #68737e; }
+    .field .block { padding-top: 10px; }
+
+    @media (max-width: 860px) {
+      .board-head { align-items: start; flex-direction: column; gap: 9px; }
+      .direction-hint { max-width: 44ch; }
+      .grid { gap: 9px; }
+      .screen-nav { padding-inline: 8px; }
+      .links { gap: 6px; }
+      .split-hero, .hero { padding-inline: 9px; }
+      .block, .field-body { padding-inline: 9px; }
+    }
+    @media (max-width: 600px) {
+      .board { width: min(100% - 22px, 440px); padding-top: 22px; }
+      .grid { grid-template-columns: 1fr; }
+      .screen { min-height: 400px; }
+      .direction-hint { max-width: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="board">
+    <header class="board-head">
+      <div>
+        <p class="kicker">HUMACH Research / QuantumLab-inspired</p>
+        <h1>More space. Clearer signals. Research at the center.</h1>
+        <p class="intro">Three original page directions using QuantumLab’s clean white canvas, confident type, and geometric discipline—reworked for HUMACH’s research areas, projects, and publications.</p>
+      </div>
+      <div class="direction-hint">Pick a mockup below, or tell me what you want to change.</div>
+    </header>
+    <section class="grid" aria-label="QuantumLab-inspired HUMACH mockups">
+      <article class="choice" data-choice="index">
+        <div class="choice-top"><strong>A · Research index</strong><span>Direct and publication-led</span></div>
+        <div class="screen index">
+          <nav class="screen-nav">
+            <a class="logo" href="#"><img src="../assets/img/brand/humach-learning-chip.svg" alt="">HUMACH</a>
+            <div class="links"><a href="#">Research</a><a href="#">Projects</a></div>
+          </nav>
+          <header class="split-hero">
+            <div>
+              <p class="overline">Research / 2026</p>
+              <h2>Questions worth solving.</h2>
+              <p>Human-centered computing for better health and more useful systems.</p>
+              <a class="btn" href="#">VIEW RESEARCH</a>
+            </div>
+            <svg class="network" viewBox="0 0 150 110" aria-hidden="true">
+              <path d="M12 79 47 52l27 13 23-37 42 22M20 24l29 28 35-8 13 38 40-32M30 98l45-33 29 26 34-44" fill="none" stroke="#9ca7b2" stroke-width="1.2"/>
+              <g fill="#151b22"><circle cx="47" cy="52" r="3"/><circle cx="74" cy="65" r="3"/><circle cx="97" cy="28" r="3"/><circle cx="139" cy="50" r="3"/></g>
+              <circle cx="97" cy="28" r="7" fill="none" stroke="#75dce1"/>
+              <circle cx="74" cy="65" r="2" fill="#75dce1"/>
+            </svg>
+          </header>
+          <div class="block">
+            <div class="block-head"><h3>Research areas</h3><span>Explore all →</span></div>
+            <div class="areas">
+              <div class="area"><b>Machine intelligence</b><small>AI · ML · language</small></div>
+              <div class="area"><b>Health technology</b><small>Signals · care</small></div>
+              <div class="area"><b>Advanced computing</b><small>Data · systems</small></div>
+            </div>
+          </div>
+          <div class="block">
+            <div class="block-head"><h3>Selected publications</h3><span>All papers →</span></div>
+            <div class="publication"><span class="pub-no">2026 / 01</span><div><h4>Human-centered learning for complex health data</h4><p>Research team · Machine intelligence</p></div></div>
+            <div class="publication"><span class="pub-no">2025 / 02</span><div><h4>Making model decisions easier to inspect</h4><p>Research team · Explainable AI</p></div></div>
+          </div>
+        </div>
+        <button class="select" type="button">Select this mockup</button>
+      </article>
+
+      <article class="choice" data-choice="matrix">
+        <div class="choice-top"><strong>B · Research system</strong><span>Big type and a clear grid</span></div>
+        <div class="screen matrix">
+          <nav class="screen-nav">
+            <a class="logo" href="#"><img src="../assets/img/brand/humach-learning-chip.svg" alt="">HUMACH Research</a>
+            <div class="links"><a href="#">About</a><a href="#">Contact</a></div>
+          </nav>
+          <header class="hero" style="position:relative">
+            <p class="overline">A connected research group</p>
+            <h2>Intelligence for real-world questions.</h2>
+            <p>Research across people, data, computing, and health.</p>
+            <a class="btn" href="#">DISCOVER HUMACH</a>
+            <span class="hero-mark" aria-hidden="true"></span>
+          </header>
+          <div class="block">
+            <div class="block-head"><h3>Where we work</h3><span>4 focus areas</span></div>
+            <div class="areas">
+              <div class="area dark-cell"><b>Human-centered AI</b><small>Systems people can trust</small></div>
+              <div class="area"><b>Health &amp; wellbeing</b><small>Better signals, better care</small></div>
+              <div class="area"><b>Data &amp; discovery</b><small>Patterns with purpose</small></div>
+              <div class="area"><b>Software in practice</b><small>Research made usable</small></div>
+            </div>
+          </div>
+          <div class="block">
+            <div class="block-head"><h3>Work in progress</h3><span>Projects →</span></div>
+            <div class="publication"><span class="pub-no">01</span><div><h4>Understanding patterns in human health signals</h4><p>Active project · Health technology</p></div><span class="pub-no">OPEN</span></div>
+            <div class="stats"><div><strong>04</strong><small>research themes</small></div><div><strong>12</strong><small>active projects</small></div><div><strong>38</strong><small>people &amp; partners</small></div></div>
+          </div>
+        </div>
+        <button class="select" type="button">Select this mockup</button>
+      </article>
+
+      <article class="choice" data-choice="field">
+        <div class="choice-top"><strong>C · Research field guide</strong><span>Guided and people-first</span></div>
+        <div class="screen field">
+          <nav class="screen-nav">
+            <a class="logo" href="#"><img src="../assets/img/brand/humach-learning-chip.svg" alt="">HUMACH</a>
+            <div class="links"><a href="#">Research</a><a href="#">People</a></div>
+          </nav>
+          <header class="hero">
+            <p class="overline">Research / people / impact</p>
+            <h2>Explore the questions shaping our work.</h2>
+            <p>Follow a research theme, meet the team, or open a project to see how ideas move into practice.</p>
+            <a class="btn" href="#">BROWSE OUR RESEARCH</a>
+          </header>
+          <div class="field-body">
+            <div class="topic-rail">
+              <div class="topic">Artificial intelligence<span>Learning and reasoning</span></div>
+              <div class="topic">Health systems<span>Data and care</span></div>
+              <div class="topic">Human factors<span>Trust and access</span></div>
+              <div class="topic">Engineering<span>Tools and deployment</span></div>
+            </div>
+            <div class="field-visual">
+              <svg viewBox="0 0 140 130" aria-hidden="true">
+                <path d="M84 0 56 37l35 20-49 31 26 42M137 18l-45 39 26 27-50 46M4 25l52 12-14 51 26 42" fill="none" stroke="#d2d9de" stroke-width="1"/>
+                <path d="M56 37 92 57 42 88l25 42" fill="none" stroke="#171d24" stroke-width="1.4"/>
+                <circle cx="56" cy="37" r="3" fill="#141a20"/><circle cx="92" cy="57" r="4" fill="#7bd8dd"/><circle cx="42" cy="88" r="3" fill="#141a20"/><circle cx="67" cy="130" r="4" fill="#7bd8dd"/>
+              </svg>
+              <b>From insight to impact</b>
+              <small>A collaborative research pathway</small>
+            </div>
+          </div>
+          <div class="block">
+            <div class="block-head"><h3>New from the lab</h3><span>News &amp; papers →</span></div>
+            <div class="publication"><span class="pub-no">PAPER / 2026</span><div><h4>Responsible AI in the health data loop</h4><p>How research becomes a usable tool.</p></div></div>
+          </div>
+        </div>
+        <button class="select" type="button">Select this mockup</button>
+      </article>
+    </section>
+  </main>
+  <script>
+    document.querySelectorAll(".choice").forEach((choice) => {
+      choice.querySelector(".select").addEventListener("click", () => {
+        document.querySelectorAll(".choice").forEach((item) => {
+          const selected = item === choice;
+          item.classList.toggle("active", selected);
+          item.querySelector(".select").textContent = selected ? "Selected · choose another" : "Select this mockup";
+        });
+      });
+    });
+  </script>
+</body>
+</html>

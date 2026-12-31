@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Flowing research signals</title>
+  <desc id="desc">Soft cyan, blue, violet, and magenta currents drift through a dark field.</desc>
+  <defs>
+    <linearGradient id="current-a" x1="180" y1="630" x2="1370" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39E7FF" stop-opacity=".03"/>
+      <stop offset=".28" stop-color="#258CFF" stop-opacity=".66"/>
+      <stop offset=".68" stop-color="#7860FF" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#FF4FB6" stop-opacity=".2"/>
+    </linearGradient>
+    <linearGradient id="current-b" x1="300" y1="100" x2="1260" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39E7FF" stop-opacity="0"/>
+      <stop offset=".44" stop-color="#39E7FF" stop-opacity=".42"/>
+      <stop offset=".78" stop-color="#A76CFF" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#FF4FB6" stop-opacity=".08"/>
+    </linearGradient>
+    <radialGradient id="glow-a" cx="0" cy="0" r="1" gradientTransform="matrix(490 170 -260 750 690 410)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#176DDB" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#04050C" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft-blur" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="34"/>
+    </filter>
+  </defs>
+  <path fill="url(#glow-a)" d="M0 0h1600v800H0z"/>
+  <g filter="url(#soft-blur)" opacity=".85">
+    <path stroke="url(#current-a)" stroke-linecap="round" stroke-width="104" d="M-120 630C170 730 280 362 565 424c204 45 224 198 409 166 195-34 263-315 527-303 95 4 151 40 215 73"/>
+    <path stroke="url(#current-b)" stroke-linecap="round" stroke-width="72" d="M-80 170c232-46 333 136 506 168 209 39 307-206 533-204 226 2 293 226 471 267 78 18 146 13 253-29"/>
+  </g>
+  <path stroke="url(#current-a)" stroke-linecap="round" stroke-opacity=".72" stroke-width="2" d="M-90 640C202 736 302 382 564 438c205 44 241 187 408 160 192-31 273-304 514-292 94 5 154 42 222 71"/>
+  <path stroke="url(#current-b)" stroke-linecap="round" stroke-opacity=".6" stroke-width="1.5" d="M-50 187c220-38 322 131 492 158 208 34 306-194 517-193 213 1 291 215 465 252 79 16 148 7 229-24"/>
+</svg>

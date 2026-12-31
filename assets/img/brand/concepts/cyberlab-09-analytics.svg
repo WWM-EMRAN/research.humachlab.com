@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t d">
+  <title id="t">Cyberlab software engineering mark</title><desc id="d">Code brackets frame connected build steps, representing research software and automation.</desc>
+  <circle cx="64" cy="64" r="58" fill="#0a1026" stroke="#283968" stroke-width="3"/>
+  <path d="m42 45-13 19 13 19m44-38 13 19-13 19" fill="none" stroke="#39e7ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M54 83 72 45" stroke="#ff4fb6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M43 96h42m-32 0v10m22-10v10m-27 0h32" stroke="#a9f7ff" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#ffb35c"><circle cx="48" cy="96" r="4"/><circle cx="64" cy="96" r="4"/><circle cx="80" cy="96" r="4"/></g>
+</svg>

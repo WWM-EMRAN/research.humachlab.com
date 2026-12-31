@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH Research Window mark</title>
+  <desc id="desc">An illustrated researcher at a laptop, with a health signal traveling from the screen into a small data constellation.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff8e8"/>
+      <stop offset="1" stop-color="#e8f0e7"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#45a99f"/>
+      <stop offset="1" stop-color="#237477"/>
+    </linearGradient>
+    <linearGradient id="halo" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f8c57c"/>
+      <stop offset="1" stop-color="#ef8d67"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="134" height="134" rx="38" fill="url(#paper)"/>
+  <path d="M23 83a50 50 0 0 1 88-32" fill="none" stroke="#d1ded7" stroke-width="2"/>
+  <path d="M30 51a42 42 0 0 1 60-24" fill="none" stroke="url(#halo)" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="92" cy="27" r="4" fill="#ed8664"/>
+
+  <path d="M41 68c2-16 10-25 23-25 14 0 22 10 22 25v11H41z" fill="#1b3549"/>
+  <path d="M45 60c0-13 7-21 19-21 11 0 18 8 18 20-8-1-14-5-18-11-5 7-11 11-19 12z" fill="#28394b"/>
+  <circle cx="63" cy="59" r="10" fill="#c87958"/>
+  <path d="M49 59c2-8 7-13 15-13 7 0 12 4 14 11-6 0-11-3-15-7-3 5-8 8-14 9z" fill="#25364a"/>
+  <path d="M33 104c3-21 13-32 30-32 17 0 28 12 31 32v14H33z" fill="url(#jacket)"/>
+  <path d="M52 76l11 12 11-12 9 7-10 13H54L43 83z" fill="#fff3df"/>
+  <path d="M58 88h10l-2 12h-7z" fill="#ef926d"/>
+
+  <path d="M30 84h66a7 7 0 0 1 7 7v34H23V91a7 7 0 0 1 7-7z" fill="#f6f2e9"/>
+  <rect x="28" y="89" width="70" height="29" rx="4" fill="#18364a"/>
+  <path d="M34 104h12l5-7 7 14 6-10h12l4-5 5 8h8" fill="none" stroke="#f29570" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16 126h96l-9 9H25z" fill="#314b5a"/>
+  <path d="M51 129h27" stroke="#d2dfd8" stroke-width="2" stroke-linecap="round"/>
+
+  <path d="M87 99c10-3 13-11 17-17 5-10 11-13 19-13" fill="none" stroke="#e98463" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="103" cy="82" r="3.2" fill="#f4b96e"/>
+  <circle cx="112" cy="72" r="3.2" fill="#48a89f"/>
+  <circle cx="124" cy="69" r="4.2" fill="#e98463"/>
+  <path d="M112 72l12-3" stroke="#537d80" stroke-width="1.6"/>
+</svg>

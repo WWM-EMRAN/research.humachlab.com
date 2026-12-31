@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">HUMACH human-centered AI mark</title>
+  <desc id="desc">A neural brain with a human-shaped central node, representing human-centered focus in artificial intelligence.</desc>
+  <path d="M80 27c-9-9-23-6-27 7-13-5-25 5-22 19-14 1-21 16-14 27-10 10-7 25 6 31-3 12 9 23 21 19 6 12 23 13 31 2 9 11 25 9 31-3 13 4 24-8 20-20 13-6 16-22 5-31 7-11 0-25-14-26 3-13-9-23-22-17-4-13-17-16-27-7z" fill="#17394c"/>
+  <path d="M80 37c-6-8-17-5-18 5-10-4-18 4-15 13-10 0-15 10-9 18-9 7-5 17 5 20-3 8 5 15 13 12 4 8 16 9 21 1 5 8 17 7 21-1 8 3 16-4 13-12 10-3 14-13 5-20 6-8 1-18-9-18 3-9-5-17-15-13-1-10-12-13-18-5z" fill="#64c7c3" stroke="#b9ebdf" stroke-width="2"/>
+  <path d="M80 43c-5-7-14-4-16 3-8-2-12 4-10 10-8 1-11 9-6 15-6 5-3 13 5 14 0 7 8 9 13 5 4 7 12 6 16 0 4 6 13 7 17-1 7 2 13-3 10-10 8-3 10-10 4-16 5-6 1-13-7-13 1-7-5-12-13-9-3-6-10-5-13 2z" fill="#2c789f"/>
+  <circle cx="81" cy="69" r="10" fill="#f0a06f"/>
+  <path d="M66 94c2-9 7-14 15-14s13 5 15 14l-7 8H73z" fill="#fff0d3" stroke="#17394c" stroke-width="2.5"/>
+  <path d="M81 76v11m-14 15 8 7 7-7" fill="none" stroke="#fff0d3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#f4a377" stroke="#17394c" stroke-width="2">
+    <circle cx="48" cy="58" r="4"/><circle cx="113" cy="59" r="4"/><circle cx="43" cy="94" r="4"/><circle cx="118" cy="95" r="4"/>
+  </g>
+</svg>
