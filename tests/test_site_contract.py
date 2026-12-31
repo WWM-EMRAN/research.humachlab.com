@@ -55,6 +55,23 @@ class SiteContractTests(unittest.TestCase):
                 self.assertIn('data-humach-page=', html)
                 self.assertIn("design-system/humach-research/tokens.css", html)
 
+    def test_all_pages_have_the_branded_accessible_loading_screen(self):
+        for page in PAGES:
+            with self.subTest(page=page):
+                html = (ROOT / page).read_text(encoding="utf-8")
+                self.assertIn('class="loading-screen"', html)
+                self.assertIn('role="status"', html)
+                self.assertIn('aria-label="Loading page content"', html)
+                self.assertIn('class="loading-indicator"', html)
+                self.assertIn('class="loading-skeleton"', html)
+        css = (ROOT / "assets/css/humach-design.css").read_text(encoding="utf-8")
+        self.assertIn(".loading-indicator", css)
+        self.assertIn("@keyframes loading-pulse", css)
+        self.assertIn("@media (prefers-reduced-motion: reduce)", css)
+        renderer = (ROOT / "assets/js/humach-site.js").read_text(encoding="utf-8")
+        self.assertIn('root.setAttribute("aria-busy", "false")', renderer)
+        self.assertEqual(self.run_renderer("home")["ariaBusy"], "false")
+
     def test_public_contact_address_is_consistent(self):
         old_address = "contact@humachresearch.org"
         new_address = "humachresearch@gmail.com"
@@ -219,6 +236,16 @@ class SiteContractTests(unittest.TestCase):
         first_card = rendered.split('<article class="record-card team-card"', 1)[1].split("</article>", 1)[0]
         self.assertIn('class="team-card-portrait" src="assets/img/emran.jpg"', first_card)
 
+    def test_homepage_team_preview_keeps_first_member_portrait(self):
+        rendered = self.run_renderer("home")["app"]
+        team_section = rendered.split("<h2>People Behind HUMACH</h2>", 1)[1].split(
+            '<a class="text-link" href="team.html">', 1
+        )[0]
+        first_card = team_section.split('<div class="card-grid card-grid-three">', 1)[1].split(
+            "</article>", 1
+        )[0]
+        self.assertIn('<img class="team-card-portrait" src="assets/img/emran.jpg"', first_card)
+
     def test_list_rows_have_full_hover_and_keyboard_focus_treatment(self):
         css = (ROOT / "assets/css/humach-design.css").read_text(encoding="utf-8")
         self.assertRegex(css, r"\.step-list li:hover,\s*\.step-list li:focus-within")
@@ -290,7 +317,7 @@ class SiteContractTests(unittest.TestCase):
 const fs = require("fs");
 const datasets = JSON.parse(process.env.HUMACH_TEST_DATA);
 const failedFetch = process.env.HUMACH_TEST_FAILED_FETCH;
-const app = { innerHTML: "" };
+const app = { innerHTML: "", attributes: {}, setAttribute(name, value) { this.attributes[name] = value; } };
 app.querySelector = () => null;
 const elements = {
   "#app": app,
@@ -322,6 +349,7 @@ eval(fs.readFileSync("assets/js/humach-site.js", "utf8"));
 document.ready();
 setImmediate(() => process.stdout.write(JSON.stringify({
   app: app.innerHTML,
+  ariaBusy: app.attributes["aria-busy"],
   header: elements["#shell-header"].innerHTML,
   footer: elements["#shell-footer"].innerHTML
 })));

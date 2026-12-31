@@ -207,7 +207,7 @@
         return '<article><span>' + esc(item.year) + '</span><div><h3>' + esc(item.title) + '</h3><p>' + esc(arr(item.authors).join(", ")) + '</p></div><span>' + esc(item.type) + "</span></article>";
       }).join("") + '</div><a class="text-link" href="publications.html">View publications and outputs</a></div></section>' +
        '<section class="section"><div class="wrap">' + sectionHead(team.section.title, team.section.subtitle, team.section.description, "assets/img/cinematic/research-people.svg") +
-      cardGrid(team.items.slice(0, 3), "three", function (item, index) { return itemCard(item, index, false); }) +
+       cardGrid(team.items.slice(0, 3), "three", teamItemCard) +
       '<a class="text-link" href="team.html">Meet the team</a></div></section>' +
        '<section class="section tint"><div class="wrap">' + sectionHead(news.section.title, news.section.subtitle, news.section.description, "assets/img/cinematic/research-seminar.svg") +
       cardGrid(news.items.slice(0, 3), "three", function (item, index) { return itemCard(item, index, false); }) +
@@ -377,6 +377,7 @@
       document.querySelector("#shell-header").innerHTML = header(site);
       document.querySelector("#shell-footer").innerHTML = footer(site);
       root.innerHTML = page === "home" ? renderHome(site) : page === "member-details" ? renderCv(site) : renderCollection(page, data, site);
+      root.setAttribute("aria-busy", "false");
       if (page === "member-details" && root.querySelector("h1")) {
         document.title = root.querySelector("h1").textContent + " | " + site.brand.name;
         if (ogTitle) ogTitle.content = document.title;
@@ -385,6 +386,7 @@
     }).catch(function (error) {
       document.querySelector("#app").innerHTML = '<section class="section"><div class="wrap load-error"><h1>Content is temporarily unavailable</h1><p>' +
         esc(error.message) + '</p><button class="button button-primary" type="button" onclick="location.reload()">Try again</button></div></section>';
+      document.querySelector("#app").setAttribute("aria-busy", "false");
       console.error("HUMACH data load failed:", error);
     });
   });
